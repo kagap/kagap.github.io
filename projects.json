@@ -718,34 +718,6 @@
     "keywords": "family friends loneliness czas rodzina"
   },
   {
-    "title": "Comparison of worldwide cost of living",
-    "date": "2023-02-04",
-    "tool": "Power BI",
-    "topics": [
-      "Economy"
-    ],
-    "text": "Prices, rents and purchasing power in 139 countries in 2022. Living in Bermuda, the most expensive, costs more than seven times as much as in Pakistan, the cheapest. Switzerland is second for prices but first for what local pay can buy. Poland's index is 39, Germany's 66.",
-    "image": "images/costliving.jpg",
-    "alt": "Comparison of worldwide cost of living dashboard preview",
-    "url": "https://app.powerbi.com/view?r=eyJrIjoiZTJmMTg0MWEtOWRkNy00M2JlLTllNWMtMjg1ZWY5NjNmMDdkIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
-    "source": "https://github.com/kagap/powerbi/tree/main/CostLivingIndex2022",
-    "keywords": "prices travel index koszty życia ceny"
-  },
-  {
-    "title": "Top 10 Countries by Military Spending",
-    "date": "2023-02-03",
-    "tool": "Power BI",
-    "topics": [
-      "Society"
-    ],
-    "text": "The ten largest military budgets of 2021, from SIPRI data. The United States spent $768 billion (in 2020 dollars), more than the other nine together and 39% of the world total. Measured against the economy, Saudi Arabia leads the ten with 6.6% of GDP.",
-    "image": "images/military.jpg",
-    "alt": "Top 10 Countries by Military Spending dashboard preview",
-    "url": "https://app.powerbi.com/view?r=eyJrIjoiOWIxZGUxNTQtNmJkZS00NDVlLThhNDYtZmE3NTg3NDUyN2MxIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
-    "source": "https://github.com/kagap/powerbi/tree/main/MilitarySpend_1988_2021",
-    "keywords": "army defence geopolitics wojsko obrona wydatki"
-  },
-  {
     "title": "Can a Cheap Sensor Replace an Analyser?",
     "date": "2026-10-07",
     "tool": "Python",
