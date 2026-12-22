@@ -1,0 +1,1302 @@
+[
+  {
+    "title": "How Much Warmer Are 40 Big Cities? 1850 to 2026",
+    "date": "2026-12-14",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "2001 to 2025 was 1.4 degrees warmer than 1951 to 1980 across 40 big cities (2.1 in Kyiv), and 82% of the months since 2001 were warmer than the 1961 to 1990 normal. A dark header with one stripe for every year coloured from the data, and a heat table of every city by decade.",
+    "image": "images/powerbi_city_warming.jpg",
+    "alt": "How much warmer are 40 big cities Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZDlkM2I0NzItMGI2Yi00NmU3LTg3YzItMWI4ZmIwMzg2MTYzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CityWarming_NOAA_1850_2026",
+    "pick": true,
+    "keywords": "weather climate temperature global warming pogoda klimat temperatura ocieplenie miasta"
+  },
+  {
+    "title": "Meteorites of the World, 860 to 2013",
+    "date": "2026-12-14",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "Only 2.4% of 45,638 meteorites were seen to fall, 48% were found in Antarctica, and irons are 2% of them but 85% of the mass, led by the 60-tonne Hoba. A night-sky look with stars and a comet, and a world map drawn from the meteorites.",
+    "image": "images/powerbi_meteorites.jpg",
+    "alt": "Meteorites of the world Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZDE1NGI1MTEtY2UzYS00ZDQwLTlkNDAtNjQ5OTZjMGEwMWQ1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/MeteoriteLandings_NASA_860_2013",
+    "keywords": "space rocks nasa kosmos meteoryty mapa"
+  },
+  {
+    "title": "What the World Grows and Raises, 1961 to 2024",
+    "date": "2026-11-27",
+    "tool": "Power BI",
+    "topics": [
+      "Health & food"
+    ],
+    "text": "The tonnage of the 47 largest crops and livestock products rose by 293% since 1961, to 10,426 million tonnes in 2024, and the wheat yield went from 1.1 to 3.6 tonnes per hectare. A hay-coloured page with a wheat header over furrows of soil, and the producers, regions and growth of 209 countries.",
+    "image": "images/powerbi_world_farming.jpg",
+    "alt": "What the world grows and raises Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMzdlOTNjN2MtMTRjYy00ZWQwLTgwNDctZjQ0OGZkMjYxNjdhIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WorldFarming_FAOSTAT_1961_2024",
+    "keywords": "agriculture crops farming food rolnictwo uprawy żywność"
+  },
+  {
+    "title": "Food Recalls in the United States, 2012 to 2026",
+    "date": "2026-11-27",
+    "tool": "Power BI",
+    "topics": [
+      "Health & food"
+    ],
+    "text": "44% of the 29,633 recalled food products are Class I, where serious harm is possible, and the most common reason, 27% of them, is an allergen missing from the label. A food-label look in black and white with a red alert colour, and a tile map of the states of the recalling firms.",
+    "image": "images/powerbi_food_recalls.jpg",
+    "alt": "Food recalls in the United States Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMmQ2YjRlMzItYjE4NC00ZWQ1LWEyNjktMDRjNTlkMDE0N2MwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/FoodRecalls_FDA_2012_2026",
+    "keywords": "fda safety allergy recalls żywność alergeny wycofania"
+  },
+  {
+    "title": "People Forced to Flee, 1951 to 2025",
+    "date": "2026-11-27",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "108.9 million people were displaced in 2025 (refugees, asylum seekers, people displaced in their own country and others) against 56.8 million in 2015; Sudan has the most with 12.9 million, and 14.7 million went home. A passport look with a dark green cover, cream pages and a red stamp for the title.",
+    "image": "images/powerbi_forced_displacement.jpg",
+    "alt": "People forced to flee Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMjE1YmZmMmUtYjg1OC00OWU1LTk4YWYtODg4OTFmNGYyZmM0IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ForcedDisplacement_UNHCR_1951_2025",
+    "keywords": "refugees migration war unhcr uchodźcy migracja wojna"
+  },
+  {
+    "title": "Consumer Prices in Europe, 1997 to 2025",
+    "date": "2026-11-24",
+    "tool": "Power BI",
+    "topics": [
+      "Economy"
+    ],
+    "text": "EU inflation peaked at 11.5% in October 2022 after energy prices rose 41.1% in a year, and by 2025 it is back to 2.5%. A till-receipt look in monospace with a dashed rule, and a heat map of every country by year.",
+    "image": "images/powerbi_consumer_prices.jpg",
+    "alt": "Consumer prices in Europe Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYzUzMjljZjAtMjdmMC00NDlhLWIxYmEtZjQ5MTM1ODBmM2Y4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ConsumerPrices_Europe_1997_2025",
+    "keywords": "inflation cost of living hicp inflacja ceny drożyzna"
+  },
+  {
+    "title": "House Prices in the UK, 1968 to 2026",
+    "date": "2026-11-24",
+    "tool": "Power BI",
+    "topics": [
+      "Economy"
+    ],
+    "text": "The average UK home costs £273,037 in August 2026, 231% more than in 2000, and in ten years prices fell in only 11 of 360 local authorities. A skyline header with two rows of buildings, and pages for regions, home types, buyers and booms and busts.",
+    "image": "images/powerbi_uk_house_prices.jpg",
+    "alt": "House prices in the UK Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZWMzNGY2NjgtNmRjZi00NGFiLWExN2ItMzg4Y2UwMmY4YjViIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/HousePrices_UK_1968_2026",
+    "keywords": "real estate property housing mortgage nieruchomości domy mieszkania ceny"
+  },
+  {
+    "title": "The Power Plants of the World",
+    "date": "2026-11-24",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "The database holds 5,707 GW in 34,936 plants, 65% of it fossil fuels, and China and the United States have 46% of it; nuclear plants ran at 88% of their capacity in 2019 against 22% for solar (plants with reported output, data to 2021). A near-black look with a caution-tape strip and a world map drawn from the plants.",
+    "image": "images/powerbi_power_plants.jpg",
+    "alt": "The power plants of the world Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYmQzNzAwMzAtOGQ5YS00ZThlLTk0YjgtNjA4OGE2ZTY3MzgwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/PowerPlants_WRI_GlobalDatabase",
+    "keywords": "energy electricity coal solar wind nuclear energia prąd elektrownie mapa"
+  },
+  {
+    "title": "Exoplanets: A Star Atlas",
+    "date": "2026-11-05",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "Of the 6,451 confirmed planets 74% were found by the transit method and only 7.7% are Earth-size; 1,504 were announced in 2016, most of them by the Kepler telescope. A picture style on aged paper, with a hand-lettered title, ink icons as the page buttons and dark tiles to pick a decade.",
+    "image": "images/powerbi_exoplanets.jpg",
+    "alt": "Exoplanets star atlas Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNDA2NjljYzktMmRhZi00MGNkLWJhNDktMzQwMzMxMGUxYWY4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Exoplanets_NASA_StarAtlas",
+    "keywords": "space planets astronomy nasa kosmos planety"
+  },
+  {
+    "title": "The Countries of the World, 1960 to 2024",
+    "date": "2026-11-05",
+    "tool": "Power BI",
+    "topics": [
+      "Society",
+      "Economy"
+    ],
+    "text": "Life expectancy of the world's people rose from 51 to 73 years since 1960 and 5.4 billion are now online, but 694 million still have no electricity, 598 million of them in Africa. A cream and orange look with the filters as dropdowns and a bubble chart that plays through the years.",
+    "image": "images/powerbi_nations.jpg",
+    "alt": "Countries of the world 1960 to 2024 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNWFiZmI1YWUtYTE3OS00YzNiLWFjMjYtMjNkOWE2MGQ2NTMwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WorldBank_Nations_1960_2024",
+    "keywords": "development gdp life expectancy world bank kraje pkb rozwój"
+  },
+  {
+    "title": "The Most Viewed Articles of Wikipedia, 2015 to 2025",
+    "date": "2026-11-05",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "In 126 monthly top-1,000 lists 53% of the articles appear for one month only and take 9.7% of the views, while 350 evergreens take 27.1%, and the ten top articles of a month get about 10%. A white page with a grey sidebar and blue links, like the encyclopedia itself.",
+    "image": "images/powerbi_wikipedia_top.jpg",
+    "alt": "Most viewed Wikipedia articles Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNWJhMDkyYWQtYzU1ZC00Y2RjLWJiMTYtYWFiZWJlMWQwMWIxIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Wikipedia_TopArticles_2015_2025",
+    "keywords": "internet encyclopedia page views wikipedia artykuły"
+  },
+  {
+    "title": "The US Congress, 1789 to 2025",
+    "date": "2026-11-04",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "The gap between the parties' average ideology is the widest in the data, 0.91 in the 119th Congress against 0.51 in 1947 to 1949, and the average member has grown from 44.8 to 59.2 years old. A parchment and navy look with a row of stars and a scatter of every member that plays through the Congresses.",
+    "image": "images/powerbi_us_congress.jpg",
+    "alt": "US Congress 1789 to 2025 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNDM4YWExOWQtMDZkMS00OTMzLWFkNzktYmI0ZTI3MzJjMDNjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Congress_Voteview_1789_2025",
+    "keywords": "politics senate house elections polityka kongres"
+  },
+  {
+    "title": "Atlantic Storms, 1851 to 2024",
+    "date": "2026-11-04",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "993 of the 1,991 Atlantic storms became hurricanes and 42 reached category 5 winds, but the count has doubled mostly because weak storms are now found: 8.6 storms a year before 1966 against 17.8 since 2000. A deep sea-blue look with the tracks of the most intense storms and the season's calendar.",
+    "image": "images/powerbi_atlantic_storms.jpg",
+    "alt": "Atlantic storms 1851 to 2024 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiOGMxYzE0MTgtNDc0MC00NDk5LWIzZmUtOWU2ZTBmZDJkYzU1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/AtlanticHurricanes_HURDAT2_1851_2024",
+    "keywords": "weather hurricanes climate pogoda huragany burze"
+  },
+  {
+    "title": "Premier League, 1993/94 to 2025/26",
+    "date": "2026-11-04",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "In 12,704 matches 45.6% were home wins, Man United won 12 titles and Man City's 100 points in 2017/18 are the record, while the home advantage vanished in 2020/21. A football-pitch look with a bump chart of league positions and a heat table of every club's points.",
+    "image": "images/powerbi_premier_league.jpg",
+    "alt": "Premier League 1993 to 2026 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNWZmMWEzYWItYjQ2Ny00YmEyLTkyYjgtNzg4NmYwZWNmZjU2IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/PremierLeague_1993_2026",
+    "keywords": "football soccer sport epl piłka nożna"
+  },
+  {
+    "title": "Satellites Since 1957: 25,278 Payloads",
+    "date": "2026-11-03",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "2025 was the busiest year with 4,511 payloads against 232 in 2015: Starlink's 10,749 satellites are 42.5% of everything launched since 1957, and payloads per launch rose from about 1.5 to 13. A drawing-board blue look with an area chart of the constellations and a scatter of low Earth orbits.",
+    "image": "images/powerbi_satellites.jpg",
+    "alt": "Satellites since 1957 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiY2FhMmVlYTctZDVlNS00MTk4LTg5MDYtZjAyYjUyZDJmZTlhIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Satellites_GCAT_1957_2025",
+    "keywords": "space launches rockets kosmos satelity rakiety"
+  },
+  {
+    "title": "Britain's Roads: 513,801 Collisions, 2021 to 2025",
+    "date": "2026-11-03",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "24.2% of the collisions were fatal or serious; fatal ones per 1,000 rise from 4.7 on 20 mph roads to 38.4 at 60 mph, and are 34.8 at night against 11 to 13 in the day. A tarmac bar with a dashed yellow centre line, road-sign tabs and a map of the police forces.",
+    "image": "images/powerbi_road_collisions.jpg",
+    "alt": "Road collisions in Great Britain Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjhhZGYwOTctNGRiOS00OWUxLTk1YzAtMDUzYTE0NzA4Njc3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/RoadCollisions_GreatBritain_2021_2025",
+    "keywords": "traffic accidents safety cars wypadki drogi samochody"
+  },
+  {
+    "title": "The Euro Against 39 Currencies Since 1999",
+    "date": "2026-11-03",
+    "tool": "Power BI",
+    "topics": [
+      "Economy"
+    ],
+    "text": "The euro bought 1.18 US dollars in January 1999 and 1.12 in October 2026, with a record of 1.60 in July 2008, and on 15 January 2015 it fell 14.4% against the Swiss franc in a single day. Mint paper and green bars with a heat table of yearly changes and the pages as tabs along the bottom.",
+    "image": "images/powerbi_euro_rates.jpg",
+    "alt": "Euro exchange rates Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMTJmMzg2NzItMGFmYy00ZGQwLTg4OGItN2JhYzdlZmM4YzVmIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/EuroRates_ECB_Since1999",
+    "keywords": "currency exchange rates forex money zloty waluty kursy złoty"
+  },
+  {
+    "title": "The World's People, 1950 to 2100",
+    "date": "2026-10-28",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "The UN projects the world to peak at 10.3 billion people in 2084 after 8.1 billion in 2023; Africa goes from 1.5 to 3.8 billion by 2100, and 63 of the 161 countries with a million people or more shrink. A UN-blue atlas look with folder tabs and a bubble chart of fertility against life expectancy that plays through the years.",
+    "image": "images/powerbi_world_demography.jpg",
+    "alt": "World population 1950 to 2100 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYmQ4OWVhMTgtZWFiMy00Y2Y0LWE4YWYtN2FmYzUwZGFiMGU5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WorldDemography_UNProspects2024",
+    "keywords": "demography ageing births ludność demografia"
+  },
+  {
+    "title": "Europe on Holiday: 3 Billion Nights a Year",
+    "date": "2026-10-28",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "Europe's 38 countries averaged 3,007 million nights a year in tourist accommodation, 46% of them by foreign guests; in 2020 the total fell to 46% of 2019, and 73% of the nights in Croatia fall in June to August. A sand and teal seaside look with a filter panel and a heat table of the seasons.",
+    "image": "images/powerbi_tourism_europe.jpg",
+    "alt": "Europe tourism nights Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYmVmZDY5ODEtYjFiNS00YTE3LTg3YjctYzU4ODE5YmMwYmQzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/TourismEurope_NightsSpent_2013_2025",
+    "keywords": "tourism travel hotels turystyka podróże wakacje"
+  },
+  {
+    "title": "LEGO Since 1949: 26,932 Sets",
+    "date": "2026-10-28",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "The median LEGO set has 57 parts and 62% have fewer than 50, yet 863 sets have 1,000 parts or more, and the biggest, World Map, has 11,695. A toy-brick look with a row of studs, the themes by number of sets and a table of the biggest sets.",
+    "image": "images/powerbi_lego_sets.jpg",
+    "alt": "LEGO sets since 1949 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNjM0MDFjM2ItODk3ZC00NWZhLWE3YjUtNmNlODZhZTZhMjk4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/LegoSets_Since1949",
+    "keywords": "toys games klocki zabawki"
+  },
+  {
+    "title": "What Is in Our Food: 7,793 Foods per 100 g",
+    "date": "2026-10-27",
+    "tool": "Power BI",
+    "topics": [
+      "Health & food"
+    ],
+    "text": "46% of the foods get most of their energy from carbohydrate, 29% from fat and 22% from protein; fats and oils take 96% of their energy from fat, and soups, sauces and spices are the saltiest groups (about 1,250 mg of sodium). A cream and forest-green look with the pages inside a rounded pill and rankings of the foods richest in protein, fibre and salt.",
+    "image": "images/powerbi_usda_foods.jpg",
+    "alt": "USDA food composition Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMzY3NjkyNjItMGE2Zi00NDgxLTliZTEtNjczYTMxMmE4OWUwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/USDAFoods_NutrientsPer100g",
+    "keywords": "nutrition diet calories vitamins odżywianie dieta kalorie"
+  },
+  {
+    "title": "Near-Earth Objects: 42,796 Rocks Near Our Orbit",
+    "date": "2026-10-27",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "2,550 of the near-Earth asteroids are classed as potentially hazardous and 935 are larger than a kilometre, but the survey found the big ones first: the median size of new discoveries fell from about a kilometre in the 1980s to 35 m in the 2020s. A green-black radar look with a radar disc and a map of orbit space.",
+    "image": "images/powerbi_near_earth_objects.jpg",
+    "alt": "Near-Earth objects Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiN2FkYmEyN2MtNzkzNy00ODE0LThmYWYtOGE1ZGRiODJmMjA5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/NearEarthObjects_OrbitsAndSizes",
+    "keywords": "space asteroids nasa kosmos asteroidy"
+  },
+  {
+    "title": "Chicago's L: 25 Years of Ridership",
+    "date": "2026-10-27",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "Boardings at the 148 stations of Chicago's L went from 151.7 million in 2001 to a peak of 198 million in 2015, fell to 62 million in 2020 and are back at 117.5 million, 66% of the 2019 level; O'Hare recovered the most of the busiest stations and the downtown ones the least. A black signage bar with a bullet in a CTA line colour for every page and a station map that draws the network.",
+    "image": "images/powerbi_chicago_l.jpg",
+    "alt": "Chicago L ridership Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMDNmMDY0ODEtYWE0MC00OTc0LWE3ZTQtYThkNjQ3NjhiOGUxIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ChicagoL_RidershipSince2001",
+    "keywords": "trains public transport metro transport kolej pociągi"
+  },
+  {
+    "title": "Airbnb in Barcelona: Listings, Prices and Hosts",
+    "date": "2026-10-26",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "15,236 Airbnb listings: Eixample has 38% of them and the highest average price (322 against 103 in Nou Barris), hosts with 10 or more listings own 49% of the listings and 36% show no licence. A light lavender dashboard with a white sidebar, a dot map made without a map service and a heat table of prices.",
+    "image": "images/powerbi_airbnb_barcelona.jpg",
+    "alt": "Airbnb in Barcelona Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYTc3ZDJmNWUtZmRmZC00MGUyLWE1NDctMDkyNTNhNmQyYWY2IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/AirbnbBarcelona_ListingsAndHosts",
+    "keywords": "rentals travel housing tourism wynajem mieszkania hiszpania"
+  },
+  {
+    "title": "NYC 311 Requests in 2023: A Service Desk",
+    "date": "2026-10-26",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "A 2% sample of New York's 311 requests in 2023 (64,518): 98.5% closed, 69.8% within three days, but the NYPD closes half of its requests in under an hour while parks and recreation takes a median of 44 days. A navy web app with a sidebar of pages and dropdown filters, KPI tiles with sparklines and a weekday-by-hour heat map.",
+    "image": "images/powerbi_nyc311.jpg",
+    "alt": "NYC 311 requests Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiM2NhOTNiYmEtMjMwYy00N2RkLTg4MGItYjFjZjVmYjdjNTNlIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/NYC311_ServiceRequests_2023",
+    "keywords": "complaints city services new york skargi miasto nowy jork"
+  },
+  {
+    "title": "Britain's Electricity in 2025: Who Generates It and How Clean It Is",
+    "date": "2026-10-26",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Great Britain's electricity in every half-hour of 2025: 129 g of CO2 per kWh on average, wind 32% of the power and gas 28%, January the dirtiest month (169 g) and June the cleanest (99 g). A dark indigo dashboard with a sidebar, a month-by-hour heat map and a dot a day of wind against carbon intensity.",
+    "image": "images/powerbi_uk_grid.jpg",
+    "alt": "Britain's electricity Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNDg4ODA3YmEtMWQ4Ni00ODQ0LWIzMjItMjlhMzQ0N2Y4Yjk5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/UKGrid_ElectricityMix_2025",
+    "keywords": "energy power carbon emissions energia prąd"
+  },
+  {
+    "title": "Nobel Prizes 1901 to 2026: Who Wins",
+    "date": "2026-10-23",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "1,036 Nobel Prize entries: the average laureate was 54.6 years old in 1901-1945 and 66.0 in 1990-2026, 6.8% are women (18.6% in the 2020s) and the United States, birthplace of 309 laureates, went from 12% to 38% of the entries. A black-and-gold look with a serif title and a dot for the age of every laureate.",
+    "image": "images/powerbi_nobel_prizes.jpg",
+    "alt": "Nobel Prizes Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYjAwNDEzN2ItNWUyZS00MDA2LWE0MDgtMDM3Yjg2OTA4ZTc4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/NobelPrizes_Laureates_1901_2026",
+    "keywords": "science winners awards nagroda nobla nauka"
+  },
+  {
+    "title": "Sunspots Since 1749: The Sun's Cycles",
+    "date": "2026-10-23",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "3,333 months of sunspots cut into 25 solar cycles: a cycle lasts 11.0 years on average, cycle 19 peaked at 285 in 1958 and cycle 24 was the weakest since cycle 14. Deep indigo with a glowing sun, one line for every cycle drawn from its own minimum and a cycle-by-year heat map.",
+    "image": "images/powerbi_sunspots.jpg",
+    "alt": "Sunspots Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjlmNDliNGUtNzg0NS00MGZlLTg0OWYtZGYyZTNkMzdkZDE4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Sunspots_SolarCycles_1749_2026",
+    "keywords": "astronomy space solar słońce kosmos"
+  },
+  {
+    "title": "Earthquakes of Magnitude 6 and Over, 1950 to 2025",
+    "date": "2026-10-23",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "10,319 earthquakes: every whole point of magnitude means about ten times fewer, 82% are shallower than 70 km and Fiji has 217 of the 605 deep ones. A light report with a slim numbered rail and a dot map of 5-degree cells built without any map service.",
+    "image": "images/powerbi_earthquakes.jpg",
+    "alt": "Earthquakes Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYzQ4ZmIzNzItMDIwOS00NWM2LWJjYTEtZDRmZGVlNzkzZmY2IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Earthquakes_M6plus_1950_2025",
+    "keywords": "seismology disasters trzęsienia ziemi"
+  },
+  {
+    "title": "America's Biggest Cities, 1790 to 2020",
+    "date": "2026-10-22",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Society"
+    ],
+    "text": "The ten most populous US places at each of 24 censuses: New York is first every time, Chicago held second from 1890 to 1980 and Los Angeles has since 1990, and the Northeast fell from 9 of the 10 places to 2. A newspaper front-page look in black and red, built around a bump chart of ranks.",
+    "image": "images/powerbi_us_cities.jpg",
+    "alt": "US cities ranking Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODVjMDE4NTctNmQyMi00ZjJlLWIyZDQtMTljNTFmMmZkYzI1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/USCities_Top10_1790_2020",
+    "keywords": "urban population history miasta ludność usa"
+  },
+  {
+    "title": "Who Lives in America: Age, Sex and Generations",
+    "date": "2026-10-22",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "339 million residents in 2024 with an average age of 39.7: people 65 and over grew from 54.5 to 61.2 million since 2020 while children under 15 fell, Maine is the oldest state and Utah the youngest. Pink and lavender pastels with population pyramids and a tile-grid map of the states.",
+    "image": "images/powerbi_us_population.jpg",
+    "alt": "US population by age and sex Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMTgyYTliZWQtZGMwMi00NWY4LWI5YzYtOTRlMWEzNzE3NDlmIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/USPopulation_AgeBySex_2020_2024",
+    "keywords": "demography census ludność demografia usa"
+  },
+  {
+    "title": "Central Park Since 1869: How New York's Weather Has Changed",
+    "date": "2026-10-22",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "57,343 days of weather: the average temperature rose from 11.3 °C in 1869-1900 to 13.8 °C in 2016-2025, and days that never thawed fell from 300 in the 1880s to 134 in the 2010s. An airy ice-blue look with warming stripes and a month-by-day heat map.",
+    "image": "images/powerbi_nyc_weather.jpg",
+    "alt": "Central Park weather Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjBlZDdlNzQtZmU5My00MTA5LThlMzktZDBkNGJiOTNiZWY1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/NYCWeather_CentralPark_1869_2025",
+    "keywords": "climate temperature new york pogoda klimat nowy jork"
+  },
+  {
+    "title": "US Tornadoes 1950-2023: Where, When and How Strong",
+    "date": "2026-10-19",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "70,022 US tornadoes from 1950 to 2023: Texas has the most (9,345) but Alabama the most deaths (677), and the 646 violent ones (0.9%) caused 62% of the 6,221 deaths. A slate-blue theme with a numbered rail and, because Bing maps are being retired, a tile-grid map built without any map service.",
+    "image": "images/powerbi_us_tornadoes.jpg",
+    "alt": "US tornadoes Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiY2MyNjRiNDgtYjA5ZC00ZDFhLWI1NDctNjU5OGI4MjFjY2Y3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/USTornadoes_1950_2023",
+    "keywords": "weather disasters storms pogoda tornada"
+  },
+  {
+    "title": "US Economy Since 1990: Prices, Jobs and Interest Rates",
+    "date": "2026-10-19",
+    "tool": "Power BI",
+    "topics": [
+      "Economy"
+    ],
+    "text": "441 months of the US economy from FRED: the latest values and their change against a year earlier, unemployment from 3.4% to 14.8%, and a yield curve that was inverted in 52 months. An amber-on-black market-terminal theme with function-key tabs.",
+    "image": "images/powerbi_us_macro.jpg",
+    "alt": "US economy Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzlhZWZkMWYtMzgzNi00MTcwLTlkYzEtMTRhMzM2NjU3NGQzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/USMacro_Since1990",
+    "keywords": "inflation unemployment fed gdp gospodarka inflacja bezrobocie stopy"
+  },
+  {
+    "title": "Cars Since 1984: What a Gallon Buys",
+    "date": "2026-10-19",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "49,868 vehicle variants tested by the EPA, 1984-2026: average MPG rose from 19.9 to 24.2, SUVs and pickups went from 21% to 63% of the models on offer, and electric cars reached an average range of 302 miles. A cream and racing-red theme with a floating dock and a shaded brand ranking.",
+    "image": "images/powerbi_fuel_economy.jpg",
+    "alt": "Fuel economy Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZTAzN2Y1YjgtMWJmMi00NDFiLThhNWYtMTFlOGE4ZWNhY2UzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/FuelEconomy_Cars1984_2026",
+    "keywords": "automotive vehicles petrol electric samochody paliwo"
+  },
+  {
+    "title": "Garment Factory: Which Teams Hit Their Target?",
+    "date": "2026-10-18",
+    "tool": "Power BI",
+    "topics": [
+      "Economy"
+    ],
+    "text": "1,197 team-days in a garment factory: the teams average 73.5% productivity against a 73.0% target, from 66.8% for the weakest team to 82.1% for the best, and sewing meets its target on 83% of days against 60% for finishing. A light grey theme with a floating header card, a ranked table with shaded cells and outcomes against target.",
+    "image": "images/powerbi_garment_productivity.jpg",
+    "alt": "Garment factory productivity Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYzU5MWI2MzgtNDAyOC00YWE4LWE1OGEtMmU0YmRjOGY3ZjRlIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/GarmentProductivity_TeamBoard",
+    "keywords": "manufacturing production workers fabryka produkcja"
+  },
+  {
+    "title": "Students: What Goes With a Good Final Grade?",
+    "date": "2026-10-18",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "1,044 course enrolments of Portuguese secondary-school students: 78% pass, 85% in Portuguese against 67% in mathematics, and the average grade climbs from 10.6 to 12.5 with study time. A dark green chalkboard theme with a commentary card beside the charts on every page.",
+    "image": "images/powerbi_student_grades.jpg",
+    "alt": "Student performance Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMTExNTYzM2QtNzhjZS00MWIwLTkxMTYtNTU0ODVmZDY0NmVlIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/StudentPerformance_FinalGrades",
+    "keywords": "education school exams szkoła edukacja uczniowie oceny"
+  },
+  {
+    "title": "Beijing Air: How Often Is It Unhealthy?",
+    "date": "2026-10-18",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy",
+      "Health & food"
+    ],
+    "text": "43,824 hourly PM2.5 readings in Beijing (2010-2014): 59% of the hours with a reading were above 55 µg/m³, winter averages 113 against 87 in spring, and the air is cleanest with a north-west wind. A charcoal theme with an air-quality colour scale, stacked bands and a filter panel on the left.",
+    "image": "images/powerbi_beijing_pm25.jpg",
+    "alt": "Beijing PM2.5 air quality Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODBiMWZjYTYtYmE1ZC00M2UzLWJkNTUtNjVlMTRmMzQxMzdjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/BeijingPM25_AirQuality",
+    "keywords": "pollution smog health china powietrze zanieczyszczenie"
+  },
+  {
+    "title": "I-94 Traffic: When Is the Road Busy?",
+    "date": "2026-10-17",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "Hourly traffic on Interstate 94 near Minneapolis (40,575 hours, 2012-2018) with the weather: an average hour sees 3,291 vehicles and the afternoon peak about 5,700. A neon dark theme with a weekday-by-hour heat map, a combo chart, a gauge, a waterfall and a ribbon chart. The record has a gap from September 2014 to May 2015, which the report shows.",
+    "image": "images/powerbi_i94_traffic.jpg",
+    "alt": "I-94 traffic Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMzQyOTliMjItMmNlMi00NDI1LWJmMmUtYjE2YzVkYTM2OWIyIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/MetroTraffic_I94Volume",
+    "keywords": "transport cars minneapolis ruch drogowy"
+  },
+  {
+    "title": "Diabetes Patients: Who Comes Back Within 30 Days?",
+    "date": "2026-10-17",
+    "tool": "Power BI",
+    "topics": [
+      "Health & food"
+    ],
+    "text": "69,970 first hospital stays of patients with diabetes in 130 US hospitals: 9.0% come back within 30 days, from 4.9% for teenagers to 10.8% for people in their eighties. A cream paper theme with a serif headline, a funnel, a ribbon chart, a waterfall and 100% stacked bars.",
+    "image": "images/powerbi_diabetes_readmission.jpg",
+    "alt": "Diabetes hospital readmission Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMDQ3ZTA3YmYtZWQ2MS00YjUzLTlkNzUtOTRlZGI4N2RhMDlkIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/DiabetesReadmission_US130Hospitals",
+    "keywords": "hospital healthcare medicine zdrowie szpital cukrzyca"
+  },
+  {
+    "title": "Wine Quality: What Makes a Good Wine?",
+    "date": "2026-10-17",
+    "tool": "Power BI",
+    "topics": [
+      "Health & food"
+    ],
+    "text": "6,497 Portuguese red and white wines with eleven lab measurements and a taster's score: average quality climbs from 5.45 for wines under 10% alcohol to 6.54 above 12%, while sugar hardly matters. A warm white theme with a burgundy menu on the right, a gauge, small multiples and red against white.",
+    "image": "images/powerbi_wine_quality.jpg",
+    "alt": "Wine quality Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMzBkOWQzNWYtMjNlZS00ZGFjLWFiNDgtZGRkZWFhMzI3ZWVjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WineQuality_VinhoVerde",
+    "keywords": "alcohol drinks wino jakość"
+  },
+  {
+    "title": "Online Shoppers: Who Buys?",
+    "date": "2026-10-15",
+    "tool": "Power BI",
+    "topics": [
+      "Economy"
+    ],
+    "text": "12,330 browsing sessions of an online shop: 15.5% end with a purchase, and the report shows how that conversion rate changes by month, type of visitor and traffic source. Six pages in a dark blue theme, with dropdown filters in the header, page tabs and hover tooltips, built on a public UCI dataset.",
+    "image": "images/powerbi_online_shoppers.jpg",
+    "alt": "Online Shoppers Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMDI1ODM2N2QtNmNmOS00ODE0LWFmMzQtMTIwYzYzZTM4NTg0IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/OnlineShoppers_PurchasingIntention",
+    "keywords": "ecommerce conversion shop marketing zakupy sklep internetowy"
+  },
+  {
+    "title": "Who Earns Over 50K? US Census Adults",
+    "date": "2026-10-15",
+    "tool": "Power BI",
+    "topics": [
+      "Economy",
+      "Society"
+    ],
+    "text": "32,561 adults from a 1994 US census extract: 24.1% earn more than 50,000 dollars a year, and the share runs from 4.6% to 44.7% by marital status and from 4.2% to 48.4% by occupation. Six pages in a brown and orange theme, with tabs in the top bar, a Filters pane and hover tooltips.",
+    "image": "images/powerbi_adult_income.jpg",
+    "alt": "Adult Census Income Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzkxZjJiODAtMDE1Yi00YzAxLTliMWYtOTE5ZWViMDc2NjQzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/AdultCensus_IncomeOver50K",
+    "keywords": "salary income wages zarobki dochód"
+  },
+  {
+    "title": "Seoul Bike Sharing: When Do People Ride?",
+    "date": "2026-10-15",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "A year of hourly bike rentals in Seoul (about 6.2 million) with the weather at each hour: rentals by month, hour of the day and season, with commuting peaks in the morning and evening. Seven pages in a purple theme, with a side menu, KPI tiles with trend lines, a Filters pane and hover tooltips.",
+    "image": "images/powerbi_seoul_bikes.jpg",
+    "alt": "Seoul bike sharing Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNGYyMDYxZWItNzMzOC00MzNkLTllYmItYjg2MDliZWJhMWZiIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SeoulBikeSharing_Demand",
+    "keywords": "transport rental weather rowery miasto"
+  },
+  {
+    "title": "F1 Analytics: Fabric Lakehouse to Power BI",
+    "date": "2026-10-03",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "An end-to-end pipeline on Microsoft Fabric: raw Kaggle CSVs, a PySpark notebook, bronze/silver/gold Delta tables, a star-schema Direct Lake model and a three-page report on 75 seasons of Formula 1 (590,000 laps).",
+    "image": "images/f1_fabric.png",
+    "alt": "F1 Analytics Power BI report preview",
+    "url": "https://github.com/kagap/powerbi/tree/main/F1_Fabric",
+    "keywords": "formula 1 racing motorsport pyspark lakehouse etl data engineering formuła 1 wyścigi"
+  },
+  {
+    "title": "Olist E-commerce: Revenue, Delivery & Reviews",
+    "date": "2026-10-02",
+    "tool": "Power BI",
+    "topics": [
+      "Economy"
+    ],
+    "text": "A relational model of ~100,000 orders from the Brazilian Olist marketplace — revenue by state and month, delivery performance, and how late deliveries drag review scores down.",
+    "image": "images/olist_ecommerce.jpg",
+    "alt": "Olist E-commerce Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZTlhZWY0ZTItZDRjMy00Y2U4LWI5ZWMtZjVhZTIyMDc0NGUzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/OlistEcommerce_BrazilianMarketplace",
+    "keywords": "ecommerce brazil sales sprzedaż sklep dostawy"
+  },
+  {
+    "title": "Steam Games: Price vs Popularity",
+    "date": "2026-09-30",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "Price, review score, genre and ownership analysis for 27,000+ games on the Steam store — does a higher price mean a better rating? Built on public SteamSpy estimates.",
+    "image": "images/steam_games.jpg",
+    "alt": "Steam Games Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMDkxMjMzZDQtNTU3Yy00OTRiLTgyY2EtMmFmYzIzMzgwN2M5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SteamGames_PriceVsPopularity",
+    "keywords": "video games gaming gry komputerowe"
+  },
+  {
+    "title": "Twitter Trends",
+    "date": "2023-02-28",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "Twitter Trends is a feature on the social media platform Twitter that displays the most popular and widely discussed topics at any given time.",
+    "image": "images/twitter.jpg",
+    "alt": "Twitter Trends dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYjM1ZDE3YTMtN2IzOC00YWQ1LWJhNWItYTNkNWRiNWNkOTNkIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/tweets_trends",
+    "keywords": "social media media społecznościowe"
+  },
+  {
+    "title": "Harry Potter Movie Scripts",
+    "date": "2023-02-13",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "The Harry Potter movies are a series of eight films based on the Harry Potter book series written by British author J.K. Rowling.",
+    "image": "images/harry_potter_movie.jpg",
+    "alt": "Harry Potter Movie Scripts dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZGFlMDc0YWMtZTVjOC00MTIzLTlmZWEtMTJlZjFlYjY0ODljIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/HarryPotterMoviesAll",
+    "keywords": "film books characters filmy książki"
+  },
+  {
+    "title": "NYC Pizza Slice",
+    "date": "2023-02-06",
+    "tool": "Power BI",
+    "topics": [
+      "Health & food"
+    ],
+    "text": "Starting in 2014, Liam Quigley logged every slice of pizza he ate in New York on the Instagram account NYC Slice. The results presented below were collected from 464 sections. In eight years, the average price of a regular piece has increased from $2.52 to $3.00.",
+    "image": "images/pizza_slices.jpg",
+    "alt": "NYC Pizza Slice dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNTAxNGM2ZmQtZmY1MS00Mjk3LWI0NWEtOGVmNjMwNWY5NzcyIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Nyc_pizza_2015-2022",
+    "keywords": "restaurants prices new york jedzenie nowy jork"
+  },
+  {
+    "title": "Who do we spend time with across our lifetime?",
+    "date": "2023-02-04",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "As we go through life we build personal relationships with different people – family, friends, coworkers, partners. These relationships, which are deeply important to all of us, evolve with time.",
+    "image": "images/timespend.jpg",
+    "alt": "Who do we spend time with across our lifetime dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODJiMjllYjAtNDA5NS00YWJiLWExZTMtMDBiMmQ3MzU5YTAzIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/TimeSpendByAge",
+    "keywords": "family friends loneliness czas rodzina"
+  },
+  {
+    "title": "Comparison of worldwide cost of living",
+    "date": "2023-02-04",
+    "tool": "Power BI",
+    "topics": [
+      "Economy"
+    ],
+    "text": "The cost of living in different countries varies widely and is influenced by a number of factors such as the country's economy, its standard of living, availability and cost of resources, and its local currency value.",
+    "image": "images/costliving.jpg",
+    "alt": "Comparison of worldwide cost of living dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZTJmMTg0MWEtOWRkNy00M2JlLTllNWMtMjg1ZWY5NjNmMDdkIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CostLivingIndex2022",
+    "keywords": "prices travel index koszty życia ceny"
+  },
+  {
+    "title": "Top 10 Countries by Military Spending",
+    "date": "2023-02-03",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "Understanding the military spending of different countries can help us gain insights into their geopolitical priorities, economic and political capabilities, and potential impact on global security and stability.",
+    "image": "images/military.jpg",
+    "alt": "Top 10 Countries by Military Spending dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiOWIxZGUxNTQtNmJkZS00NDVlLThhNDYtZmE3NTg3NDUyN2MxIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/MilitarySpend_1988_2021",
+    "keywords": "army defence geopolitics wojsko obrona wydatki"
+  },
+  {
+    "title": "Can a Cheap Sensor Replace an Analyser?",
+    "date": "2026-10-07",
+    "tool": "Python",
+    "topics": [
+      "Nature & energy",
+      "Machine learning"
+    ],
+    "text": "Low-cost air quality sensors calibrated against a reference analyser and tested six months later. A static calibration fails completely for nitrogen dioxide, while a weekly re-calibration on the last eight weeks of reference readings recovers it.",
+    "image": "images/air_quality_calibration.png",
+    "alt": "Ten days of carbon monoxide: reference analyser against static and re-calibrated sensor",
+    "url": "notebooks/air_quality_calibration.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/27_air_quality_calibration",
+    "keywords": "pollution calibration iot regression czujniki powietrze"
+  },
+  {
+    "title": "Is It Getting Warmer Where You Live?",
+    "date": "2026-10-07",
+    "tool": "Python",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Fifteen years of daily weather in twelve cities with a confidence interval on every trend: six cities are clearly warming, 2024 was the warmest year in half of them, and the number of significant results is compared with what chance alone would produce.",
+    "image": "images/climate_trends.png",
+    "alt": "Annual mean temperature with a trend line in twelve cities",
+    "url": "notebooks/climate_trends.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/26_climate_trends",
+    "keywords": "weather statistics trend pogoda klimat"
+  },
+  {
+    "title": "Spam or Not?",
+    "date": "2026-10-07",
+    "tool": "Python",
+    "topics": [
+      "Machine learning"
+    ],
+    "text": "A text-message spam filter judged on what matters: duplicates removed before splitting, 99% precision on unseen messages, the real messages it gets wrong, and a stress test showing that plausible hand-made clues such as digits and currency signs make it easier to fool.",
+    "image": "images/sms_spam.png",
+    "alt": "Words that push an SMS towards spam or towards a normal message",
+    "url": "notebooks/sms_spam.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/25_sms_spam",
+    "keywords": "classification nlp text sms tekst klasyfikacja"
+  },
+  {
+    "title": "Who Will Miss Their Next Payment?",
+    "date": "2026-10-07",
+    "tool": "Python",
+    "topics": [
+      "Economy",
+      "Machine learning"
+    ],
+    "text": "A credit risk model for 30,000 card clients, built to be used: probabilities checked for honesty, a cut-off chosen by what mistakes cost rather than by 0.5, and an audit of who is approved and who is wrongly rejected, by sex, education, marital status and age.",
+    "image": "images/credit_default.png",
+    "alt": "Credit risk model: expected cost against the threshold and cumulative gains",
+    "url": "notebooks/credit_default.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/24_credit_default",
+    "pick": true,
+    "keywords": "credit risk scoring fairness banking kredyt ryzyko bank"
+  },
+  {
+    "title": "How Many Bikes Will Washington Rent Tomorrow?",
+    "date": "2026-10-06",
+    "tool": "Python",
+    "topics": [
+      "Cities & travel",
+      "Machine learning"
+    ],
+    "text": "Hourly demand forecasting for a bike-sharing system, judged on six months the model never saw. A scale-free target removes the bias that a growing system causes, conformal calibration turns a 69% interval into an honest 80%, and the errors on holidays and Hurricane Sandy show where it fails.",
+    "image": "images/bike_demand.png",
+    "alt": "Bike demand forecast for a September week with its 80% prediction interval",
+    "url": "notebooks/bike_demand.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/23_bike_demand",
+    "keywords": "forecasting regression time series prognoza rowery"
+  },
+  {
+    "title": "Who Are the Bank's Customers?",
+    "date": "2026-10-06",
+    "tool": "Python",
+    "topics": [
+      "Economy",
+      "Machine learning"
+    ],
+    "text": "K-means segmentation of 45,000 bank clients with elbow, silhouette and stability checks, plus an honest business test: the six segments respond differently to a term-deposit offer, but a single yes/no question about a housing loan targets almost as well.",
+    "image": "images/bank_segments.png",
+    "alt": "Bank clients in two dimensions, coloured by K-means segment",
+    "url": "notebooks/bank_segments.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/22_bank_segments",
+    "keywords": "clustering kmeans segmentation marketing segmentacja klienci bank"
+  },
+  {
+    "title": "What Should This Listener Hear Next?",
+    "date": "2026-10-06",
+    "tool": "Python",
+    "topics": [
+      "Sport & culture",
+      "Machine learning"
+    ],
+    "text": "A music recommender for 1,900 Last.fm listeners built three ways: popularity, item-item filtering and implicit ALS written from scratch in NumPy. Scored on listening it never saw, personalisation roughly triples the hit rate, and the model learns genres without being told.",
+    "image": "images/lastfm_recommender.png",
+    "alt": "Map of the 70 most popular Last.fm artists learned by the recommender",
+    "url": "notebooks/lastfm_recommender.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/21_lastfm_recommender",
+    "keywords": "recommendation recommender als muzyka rekomendacje"
+  },
+  {
+    "title": "Can a Simple Rating Beat the Bookmakers?",
+    "date": "2026-10-06",
+    "tool": "Python",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "Elo ratings built from 27,000 matches in Europe's top five leagues and tested on seasons the model never saw, against Bet365's odds. Ratings alone get most of the way to the bookmakers, and a quietly changing home advantage explains most of the rest.",
+    "image": "images/elo_football.png",
+    "alt": "Elo ratings of eight clubs from 2010 to 2025",
+    "url": "notebooks/elo_football.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/20_football_elo",
+    "keywords": "football soccer sport betting odds piłka nożna zakłady"
+  },
+  {
+    "title": "Will This Order Arrive Late?",
+    "date": "2026-10-04",
+    "tool": "Python",
+    "topics": [
+      "Economy",
+      "Machine learning"
+    ],
+    "text": "A machine-learning model on 96,000 Brazilian Olist orders that flags deliveries likely to miss their estimate. Validated on the future, not a random split: the riskiest 20% of orders catch about 40% of all late deliveries.",
+    "image": "images/late_delivery_model.png",
+    "alt": "Late delivery model: ROC curve and late orders caught versus orders flagged",
+    "url": "notebooks/late_delivery_model.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/08_late_delivery_model",
+    "keywords": "classification ecommerce delivery logistics dostawa logistyka"
+  },
+  {
+    "title": "The Keeling Curve",
+    "date": "2026-09-29",
+    "tool": "Python",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Is atmospheric CO2 still climbing, and faster than before? A notebook plotting the full Mauna Loa record since 1958 and comparing the pace of increase decade by decade.",
+    "image": "images/keeling_curve.png",
+    "alt": "Keeling Curve notebook preview",
+    "url": "notebooks/keeling_curve.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/05_keeling_curve",
+    "keywords": "climate carbon dioxide co2 klimat"
+  },
+  {
+    "title": "Who Wins the Nobel Prize?",
+    "date": "2026-09-28",
+    "tool": "Python",
+    "topics": [
+      "Society"
+    ],
+    "text": "120+ years of laureates, and how unevenly the prize has been shared between men and women, and between categories. Built on the official Nobel Prize API.",
+    "image": "images/nobel_prizes.png",
+    "alt": "Nobel Prizes notebook preview",
+    "url": "notebooks/nobel_prizes.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/06_nobel_prizes",
+    "keywords": "science gender awards nagroda nobla nauka"
+  },
+  {
+    "title": "Is the Earth Getting Shakier?",
+    "date": "2026-09-27",
+    "tool": "Python",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Counting significant earthquakes (M5.0+) per year since 1990 with the USGS global catalogue — and why the mid-2000s rise is mostly better monitoring, not a shakier planet.",
+    "image": "images/earthquakes.png",
+    "alt": "Earthquakes notebook preview",
+    "url": "notebooks/earthquakes.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/07_earthquakes",
+    "keywords": "seismology usgs trzęsienia ziemi"
+  },
+  {
+    "title": "Currency Volatility",
+    "date": "2026-09-17",
+    "tool": "Python",
+    "topics": [
+      "Economy"
+    ],
+    "text": "How bumpy has the zloty's ride against USD, EUR and GBP really been? A Jupyter notebook pulling five years of daily rates straight from the NBP (Narodowy Bank Polski) API.",
+    "image": "images/currency_volatility.png",
+    "alt": "Currency volatility notebook preview",
+    "url": "notebooks/currency_volatility.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/01_currency_volatility",
+    "keywords": "exchange rates forex pln złoty kursy waluty"
+  },
+  {
+    "title": "Tallest Nations",
+    "date": "2026-09-16",
+    "tool": "Python",
+    "topics": [
+      "Society"
+    ],
+    "text": "Which countries produce the tallest people, and how big is the gap between men and women within each of them? A notebook built on Our World in Data's height statistics.",
+    "image": "images/tallest_nations.png",
+    "alt": "Tallest nations notebook preview",
+    "url": "notebooks/tallest_nations.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/02_tallest_nations",
+    "keywords": "height body statistics wzrost"
+  },
+  {
+    "title": "How Connected Is the World?",
+    "date": "2026-09-15",
+    "tool": "Python",
+    "topics": [
+      "Society"
+    ],
+    "text": "Tracking the internet adoption curve for Poland and five other countries, from the dial-up era to (nearly) universal access. Data from Our World in Data.",
+    "image": "images/internet_users.png",
+    "alt": "Internet adoption notebook preview",
+    "url": "notebooks/internet_users.html",
+    "source": "https://github.com/kagap/python_project/tree/main/mini_projects/03_internet_users",
+    "keywords": "broadband technology poland technologia polska"
+  },
+  {
+    "title": "Twenty Thousand Board Games",
+    "date": "2026-10-14",
+    "tool": "SQL",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "BoardGameGeek's ratings in plain SQL, with a focus on how a ranking is built: the average rating of new games climbs from 6.0 to 7.4 while the adjusted rating stays flat, a regression computed from sums recovers the roughly 2,000 imaginary ratings inside the site's Bayesian average, and a recursive CTE that splits text lists shows solo, cooperative and worker-placement games taking over.",
+    "image": "images/boardgames.png",
+    "alt": "Average rating and Bayesian average of board games by publication year, 1990 to 2021",
+    "url": "notebooks/boardgames.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/36_boardgames_sql/boardgames_queries.sql",
+    "keywords": "games ratings gry planszowe"
+  },
+  {
+    "title": "The World's Airline Network",
+    "date": "2026-10-14",
+    "tool": "SQL",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "OpenFlights' airports and routes in plain SQL, treated as a graph: 27% of airports with departures have a single destination while the top 10% hold 63% of all connections, a great-circle distance written as a SQL expression, and recursive CTEs that show how many flights it takes to reach the rest of the world and rebuild the shortest itinerary from Warsaw to Easter Island.",
+    "image": "images/openflights.png",
+    "alt": "Share of the airline network reached within one to six flights from five airports",
+    "url": "notebooks/openflights.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/35_openflights_sql/openflights_queries.sql",
+    "keywords": "flights airports aviation travel graph loty lotniska"
+  },
+  {
+    "title": "131 Years of American Baby Names",
+    "date": "2026-10-14",
+    "tool": "SQL",
+    "topics": [
+      "Society"
+    ],
+    "text": "The Social Security Administration's name counts in plain SQL, with a focus on how naming changed: the ten most popular boys' names fell from 44% of boys in 1880 to 9% in 2010, Mary stayed number one for 67 years, names such as Leslie, Kelly and Aubrey moved from boys to girls, and a recursive calendar shows how fast a fad like Brittany falls compared with a classic.",
+    "image": "images/us_baby_names.png",
+    "alt": "Share of boys and girls given one of the ten most popular names, 1880 to 2010",
+    "url": "notebooks/us_baby_names.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/34_us_baby_names_sql/us_baby_names_queries.sql",
+    "keywords": "demography popularity imiona"
+  },
+  {
+    "title": "175 Years of Atlantic Hurricanes",
+    "date": "2026-10-08",
+    "tool": "SQL",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "NOAA's hurricane database in plain SQL, with a focus on separating real change from better detection: hurricane counts that stayed flat until 1995 while named storms rose, season energy records, rapid intensification found with a self-join on time, and streaks of seasons found with the gaps-and-islands trick.",
+    "image": "images/atlantic_hurricanes.png",
+    "alt": "Atlantic named storms and hurricanes per season with a 10-season average",
+    "url": "notebooks/atlantic_hurricanes.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/33_atlantic_hurricanes_sql/atlantic_hurricanes_queries.sql",
+    "keywords": "weather storms climate pogoda huragany"
+  },
+  {
+    "title": "6,445 Worlds Beyond the Solar System",
+    "date": "2026-10-08",
+    "tool": "SQL",
+    "topics": [
+      "Space"
+    ],
+    "text": "Every confirmed exoplanet in plain SQL, with a focus on what our instruments can and cannot see: the two Kepler batches that make up a third of the catalogue, the dip in planet sizes between rock and gas, how mass and radius are often estimated rather than measured, and neighbouring planets that cluster near a 3:2 period ratio.",
+    "image": "images/exoplanets.png",
+    "alt": "Exoplanet discoveries per year by detection method",
+    "url": "notebooks/exoplanets.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/32_exoplanets_sql/exoplanets_queries.sql",
+    "keywords": "space planets nasa kosmos planety"
+  },
+  {
+    "title": "Every Rocket Launch in History",
+    "date": "2026-10-08",
+    "tool": "SQL",
+    "topics": [
+      "Space"
+    ],
+    "text": "All 71,541 rocket launches since 1942 in plain SQL, 7,190 of them to orbit: why spaceflight spent fifty years at about 100 launches a year and then tripled, how rockets get safer with each flight, SpaceX's share of the world total, and the longest unbroken runs of success found with the gaps-and-islands trick.",
+    "image": "images/space_launches.png",
+    "alt": "SpaceX share of the world's orbital launches and of tonnes to orbit",
+    "url": "notebooks/space_launches.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/31_space_launches_sql/space_launches_queries.sql",
+    "keywords": "space rockets satellites kosmos rakiety"
+  },
+  {
+    "title": "Twenty Years of Polish Counties",
+    "date": "2026-10-08",
+    "tool": "SQL",
+    "topics": [
+      "Society",
+      "Economy"
+    ],
+    "text": "Wages, unemployment, population and age for all 380 Polish counties from official statistics, in plain SQL: a pivot view, border changes caught with LAG before they distort the comparison, a regression slope computed from sums to test whether poorer counties catch up, rank changes and the counties that stay at the bottom of the unemployment table year after year.",
+    "image": "images/poland_counties.png",
+    "alt": "Starting wage in 2010 against wage growth to 2024 across Polish counties",
+    "url": "notebooks/poland_counties.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/30_poland_counties_sql/poland_counties_queries.sql",
+    "pick": true,
+    "keywords": "poland polska powiaty gus wynagrodzenia bezrobocie zarobki"
+  },
+  {
+    "title": "80,000 Free Books",
+    "date": "2026-10-08",
+    "tool": "SQL",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "The Project Gutenberg catalogue in plain SQL: how the library grew in bursts, the slow drift away from English, authors born between 1800 and 1890 behind most of it, lifespans over five centuries, subject pairs measured with lift and a recursive CTE that splits titles into words.",
+    "image": "images/gutenberg_books.png",
+    "alt": "Number of books and authors by decade of the author's birth",
+    "url": "notebooks/gutenberg_books.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/29_gutenberg_sql/gutenberg_books_queries.sql",
+    "keywords": "gutenberg literature library książki literatura"
+  },
+  {
+    "title": "Every Ball of the IPL",
+    "date": "2026-10-08",
+    "tool": "SQL",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "Nearly 300,000 deliveries from the Indian Premier League in plain SQL: how scoring jumped from 161 to 193 runs per innings, batting and bowling tables built from joins and CASE logic, powerplay against death overs, whether chasing or the toss matters, season caps with ROW_NUMBER and career totals as running sums.",
+    "image": "images/ipl_cricket.png",
+    "alt": "Career run totals of the five leading IPL run scorers",
+    "url": "notebooks/ipl_cricket.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/28_ipl_cricket_sql/ipl_cricket_queries.sql",
+    "keywords": "sport cricket india krykiet"
+  },
+  {
+    "title": "100,000 Movie Ratings",
+    "date": "2026-10-06",
+    "tool": "SQL",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "The MovieLens sample in plain SQL: a weighted rating that stops one-vote movies from topping the chart, genre popularity from a many-to-many table, user activity deciles and the films that split the audience, built from a standard deviation computed out of sums.",
+    "image": "images/movielens.png",
+    "alt": "MovieLens: top movies by weighted rating",
+    "url": "notebooks/movielens.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/19_movielens_sql/movielens_queries.sql",
+    "keywords": "film recommendations filmy oceny"
+  },
+  {
+    "title": "Inside New York's Restaurant Inspections",
+    "date": "2026-10-06",
+    "tool": "SQL",
+    "topics": [
+      "Health & food",
+      "Cities & travel"
+    ],
+    "text": "163,000 inspection records for 26,000 restaurants: A, B and C grades by borough, the most cited violations, medians per cuisine built from window functions, chain rankings from both ends and what happens at the next inspection after a failing one.",
+    "image": "images/nyc_restaurants.png",
+    "alt": "NYC restaurants: share of A, B and C grades by borough",
+    "url": "notebooks/nyc_restaurants.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/18_nyc_restaurants_sql/nyc_restaurants_queries.sql",
+    "keywords": "hygiene food safety new york restauracje sanepid nowy jork"
+  },
+  {
+    "title": "25 Seasons of the Premier League",
+    "date": "2026-10-06",
+    "tool": "SQL",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "9,500 matches from 2000/01 to 2024/25, with every league table rebuilt in SQL: champions and margins, Leicester's title race, Arsenal's 49-match unbeaten run, comebacks, home advantage without crowds and a calibration check of the bookmakers' odds.",
+    "image": "images/premier_league.png",
+    "alt": "Premier League: points after each match in the 2015/16 title race",
+    "url": "notebooks/premier_league.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/17_premier_league_sql/premier_league_queries.sql",
+    "keywords": "football soccer sport epl piłka nożna"
+  },
+  {
+    "title": "Jobs and Prices Across Europe",
+    "date": "2026-10-05",
+    "tool": "SQL",
+    "topics": [
+      "Economy"
+    ],
+    "text": "Monthly unemployment and inflation for about 40 European countries from Eurostat: crisis peaks and recoveries, Poland against the EU average, the 2022 price shock by category and the longest runs of falling unemployment.",
+    "image": "images/eurostat_europe.png",
+    "alt": "Eurostat: peak unemployment compared with today",
+    "url": "notebooks/eurostat_europe.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/16_eurostat_sql/eurostat_europe_queries.sql",
+    "keywords": "unemployment inflation eu bezrobocie inflacja europa ceny"
+  },
+  {
+    "title": "A Year of Road Collisions in Britain",
+    "date": "2026-10-05",
+    "tool": "SQL",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "104,258 injury collisions across three linked tables from the Department for Transport: how severity changes with speed limit, darkness, vehicle type and age, and why the quiet night hours are the most dangerous.",
+    "image": "images/uk_road_safety.png",
+    "alt": "UK road safety: collisions by weekday and hour",
+    "url": "notebooks/uk_road_safety.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/15_uk_road_safety_sql/uk_road_safety_queries.sql",
+    "keywords": "traffic accidents safety wypadki drogi"
+  },
+  {
+    "title": "A Month of New York Yellow Cabs",
+    "date": "2026-10-05",
+    "tool": "SQL",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "Three million real taxi trips from January 2023, queried in SQL: week-on-week change with LAG, the evening rush, airport runs, tipping behaviour and how traffic speed drops to about 12 mph in the daytime.",
+    "image": "images/nyc_taxi.png",
+    "alt": "NYC taxi: pickups by weekday and hour",
+    "url": "notebooks/nyc_taxi.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/14_nyc_taxi_sql/nyc_taxi_queries.sql",
+    "keywords": "taxi transport travel new york taksówki nowy jork"
+  },
+  {
+    "title": "60 Years of Countries Getting Richer",
+    "date": "2026-10-04",
+    "tool": "SQL",
+    "topics": [
+      "Economy"
+    ],
+    "text": "Income, population, life expectancy and CO2 for 217 countries since 1960, from the World Bank API: growth indices, the pandemic's hit to life expectancy, income versus health and who grew while cutting emissions.",
+    "image": "images/world_bank.png",
+    "alt": "World Bank: countries that grew richest the fastest",
+    "url": "notebooks/world_bank.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/13_world_bank_sql/world_bank_queries.sql",
+    "keywords": "gdp development poverty pkb kraje rozwój"
+  },
+  {
+    "title": "What New Yorkers Complain About",
+    "date": "2026-10-04",
+    "tool": "SQL",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "214,000 real 311 requests from NYC Open Data. Medians and percentiles built from window functions show which agencies respond within an hour and which take weeks, plus complaint clocks, seasons and borough fingerprints.",
+    "image": "images/nyc311.png",
+    "alt": "NYC 311: response time by agency",
+    "url": "notebooks/nyc311.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/12_nyc311_sql/nyc311_queries.sql",
+    "keywords": "complaints city services skargi miasto nowy jork"
+  },
+  {
+    "title": "A Year of Crime in Chicago",
+    "date": "2026-10-04",
+    "tool": "SQL",
+    "topics": [
+      "Cities & travel",
+      "Society"
+    ],
+    "text": "All 263,850 incidents reported in 2023, explored in SQL: arrest rates by crime type, neighbourhood profiles, a z-score for unusual days, a 42-day hot streak and why the 1st of the month spikes.",
+    "image": "images/chicago_crime.png",
+    "alt": "Chicago crime: reported incidents by weekday and hour",
+    "url": "notebooks/chicago_crime.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/11_chicago_crime_sql/chicago_crime_queries.sql",
+    "keywords": "police safety przestępczość policja"
+  },
+  {
+    "title": "Two Years of an Online Gift Shop",
+    "date": "2026-10-04",
+    "tool": "SQL",
+    "topics": [
+      "Economy"
+    ],
+    "text": "One million real order lines from a UK wholesale retailer: Christmas seasonality, a Pareto of customers, RFM segments, cohort retention and a market-basket analysis with lift. All in plain SQL.",
+    "image": "images/online_retail.png",
+    "alt": "Online retail: share of each customer cohort that buys again",
+    "url": "notebooks/online_retail.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/10_online_retail_sql/online_retail_queries.sql",
+    "keywords": "ecommerce retail customers rfm sprzedaż sklep klienci"
+  },
+  {
+    "title": "A Music Store in Plain SQL",
+    "date": "2026-10-04",
+    "tool": "SQL",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "Ten business questions on the Chinook sample database, answered in pure SQL: window functions, a recursive CTE, cohort retention, RFM segmentation and a market-basket self-join. It is generated sample data, so the project shows technique rather than real-world findings.",
+    "image": "images/chinook_sql.png",
+    "alt": "Chinook SQL notebook: genre share of revenue with cumulative line",
+    "url": "notebooks/chinook_sql.html",
+    "source": "https://github.com/kagap/python_project/blob/main/mini_projects/09_chinook_sql/chinook_queries.sql",
+    "keywords": "music shop database muzyka sklep baza"
+  },
+  {
+    "title": "Meat Production in Germany",
+    "date": "2023-03-06",
+    "tool": "Tableau",
+    "topics": [
+      "Health & food"
+    ],
+    "text": "Meat production in Germany fell sharply in 2022. The Federal Statistical Office (Destatis) reports that commercial slaughterhouses produced 7.0 million tonnes of meat in 2022, according to provisional results.",
+    "image": "images/germany_meat.jpg",
+    "alt": "Meat Production in Germany dashboard preview",
+    "url": "https://public.tableau.com/app/profile/kamil.molasy/viz/2023W10MeatProductioninGermany_16781344800680/Dashboard1?publish=yes",
+    "keywords": "agriculture food mięso niemcy"
+  },
+  {
+    "title": "Caffeine levels in high street coffees vary significantly",
+    "date": "2023-02-25",
+    "tool": "Tableau",
+    "topics": [
+      "Health & food"
+    ],
+    "text": "Where you buy your coffee from could make a big difference to your daily caffeine intake, with some high street coffees containing nearly five times as much caffeine as others.",
+    "image": "images/caffe.jpg",
+    "alt": "Caffeine levels in high street coffees dashboard preview",
+    "url": "https://public.tableau.com/app/profile/kamil.molasy/viz/makeovermonday2023w9/Dashboard1?publish=yes",
+    "keywords": "coffee drinks kawa"
+  },
+  {
+    "title": "Global Passenger Electric Vehicle Market Share",
+    "date": "2023-02-24",
+    "tool": "Tableau",
+    "topics": [
+      "Nature & energy",
+      "Cities & travel"
+    ],
+    "text": "The Global Passenger Electric Vehicle Market Share visualisation is a graphical representation of the market share of electric vehicles (EVs) in the global passenger vehicle market.",
+    "image": "images/electric_vehicle.jpg",
+    "alt": "Global Passenger Electric Vehicle Market Share dashboard preview",
+    "url": "https://public.tableau.com/app/profile/kamil.molasy/viz/ElectricVehicle_16772310439260/Dashboard1?publish=yes",
+    "keywords": "cars automotive ev electric samochody elektryczne"
+  },
+  {
+    "title": "Covid-19 Cases",
+    "date": "2023-02-22",
+    "tool": "Tableau",
+    "topics": [
+      "Health & food"
+    ],
+    "text": "The COVID-19 cases visualisation is a graphical representation of the number of cases of COVID-19, a highly contagious respiratory illness caused by the novel coronavirus.",
+    "image": "images/covid19.jpg",
+    "alt": "Covid-19 Cases dashboard preview",
+    "url": "https://public.tableau.com/app/profile/kamil.molasy/viz/Covid-19_16774826576180/Dashboard1?publish=yes",
+    "keywords": "pandemic coronavirus health pandemia koronawirus zdrowie"
+  }
+]
