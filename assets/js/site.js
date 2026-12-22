@@ -164,10 +164,10 @@
 			if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(function () { said("Copied"); }, older); else older();
 		});
 	});
-	var write = $("write");                         // the "Email me" menu closes with Escape and with a click next to it
-	document.addEventListener("click", function (ev) { if (!write.contains(ev.target)) write.open = false; });
+	var emailMenu = $("write");                       // the "Email me" menu closes with Escape and with a click next to it
+	document.addEventListener("click", function (ev) { if (!emailMenu.contains(ev.target)) emailMenu.open = false; });
 	document.addEventListener("keydown", function (ev) {
-		if (ev.key === "Escape" && write.open) { write.open = false; write.querySelector("summary").focus(); }
+		if (ev.key === "Escape" && emailMenu.open) { emailMenu.open = false; emailMenu.querySelector("summary").focus(); }
 	});
 	if ("IntersectionObserver" in window) {
 		var past = false, end = false, foot = document.querySelector(".foot");      // the button must not cover the links in the footer
