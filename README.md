@@ -1,16 +1,16 @@
 # Kamil Molasy — Data Portfolio
 
-Personal portfolio site, live at **[kagap.github.io](https://kagap.github.io)**, showcasing data analytics work across Power BI, SQL, Python and Tableau.
+Personal portfolio site, live at **[kagap.github.io](https://kagap.github.io)**, showcasing data analytics work across Power BI, SQL and Python.
 
 ## 📄 Pages
 
 * [`index.html`](index.html): all projects, with search and filters by tool and topic
-* [`powerbi.html`](powerbi.html), [`sql.html`](sql.html), [`python.html`](python.html), [`tableau.html`](tableau.html): the same page with one tool selected
+* [`powerbi.html`](powerbi.html), [`sql.html`](sql.html), [`python.html`](python.html): the same page with one tool selected
 * [`notebooks/`](notebooks): the Jupyter notebooks behind the SQL and Python projects
 
 ## ➕ Adding a Project
 
-The five pages are generated, so do not edit them by hand.
+The four pages are generated, so do not edit them by hand.
 
 1. Put the picture in `images/`.
 2. Add an entry to [`projects.json`](projects.json): title, date, tool, topics, text, image, link, source and a few search keywords.

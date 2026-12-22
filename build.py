@@ -3,7 +3,7 @@
     python build.py
 
 projects.json holds one entry for every project; the script sorts them by date. From it this script writes
-index.html (all projects) and powerbi.html, python.html, sql.html and tableau.html (the same page with one tool chosen), the small WebP thumbnails in
+index.html (all projects) and powerbi.html, python.html and sql.html (the same page with one tool chosen), the small WebP thumbnails in
 images/thumbs/, the picture for link previews (images/og.png) and, in the notebook pages, a proper title and a bar that leads back to the portfolio.
 
 To add a project: put its picture in images/, add an entry to projects.json and run the script. "keywords" are extra words (English and Polish) that the
@@ -32,7 +32,6 @@ TOOLS = {
     "Power BI": ("powerbi.html", "Open dashboard", "Source files"),
     "SQL": ("sql.html", "Open notebook", "SQL queries"),
     "Python": ("python.html", "Open notebook", "Source files"),
-    "Tableau": ("tableau.html", "Open in Tableau", "Source files"),
 }
 TOPICS = ["Economy", "Society", "Cities & travel", "Nature & energy", "Space", "Health & food", "Sport & culture", "Machine learning"]
 
@@ -107,7 +106,7 @@ def page(projects, tool):
         ordered = [p for p in projects if p["tool"] == tool] + [p for p in projects if p["tool"] != tool]
     else:
         title = "Kamil Molasy | Data portfolio"
-        desc = f"{len(projects)} data projects by Kamil Molasy: Power BI and Tableau dashboards, Python and SQL notebooks, built from public datasets."
+        desc = f"{len(projects)} data projects by Kamil Molasy: Power BI dashboards, Python and SQL notebooks, built from public datasets."
         ordered = [p for p in projects if p.get("pick")] + [p for p in projects if not p.get("pick")]
     url = SITE + (TOOLS[tool][0] if tool else "")
     ver = lambda f: hashlib.md5((ROOT / f).read_bytes()).hexdigest()[:8]
@@ -161,7 +160,7 @@ def page(projects, tool):
 </nav>
 <div class="hero">
 <h1>Kamil Molasy</h1>
-<p>I build dashboards and visualisations in Power BI, Tableau and Python, and query the data behind them in SQL, to turn public datasets into stories worth a second look.</p>
+<p>I build dashboards and visualisations in Power BI and Python, and query the data behind them in SQL, to turn public datasets into stories worth a second look.</p>
 <ul class="acts">
 <li><details class="write" id="write"><summary class="btn main">Email me</summary><div class="ways">
 <strong class="addr">{EMAIL}</strong>
@@ -205,7 +204,7 @@ def page(projects, tool):
 <div class="wrap two">
 <div>
 <h2>About me</h2>
-<p>I'm a data enthusiast who likes turning spreadsheets and public datasets into something people actually want to look at. Right now my toolkit is Power BI and Tableau for dashboards, Python (pandas, matplotlib, Jupyter) for one-off data stories, and SQL for digging into relational data. This site is basically a running log of that.</p>
+<p>I'm a data enthusiast who likes turning spreadsheets and public datasets into something people actually want to look at. Right now my toolkit is Power BI for dashboards, Python (pandas, matplotlib, Jupyter) for one-off data stories, and SQL for digging into relational data. This site is basically a running log of that.</p>
 <p>Based in Bytom, Poland, always happy to talk data over email.</p>
 </div>
 <div id="contact">
@@ -239,7 +238,7 @@ def link_preview(projects):
         im.paste(t, ((i % 3) * (w + gap), 210 + (i // 3) * (h + gap)))
     d = ImageDraw.Draw(im)
     d.text((48, 34), "Kamil Molasy", font=ImageFont.truetype("C:/Windows/Fonts/seguibl.ttf", 72), fill="#ffffff")
-    d.text((50, 134), "Power BI, SQL, Python and Tableau projects", font=ImageFont.truetype("C:/Windows/Fonts/segoeui.ttf", 34), fill="#c4ced6")
+    d.text((50, 134), "Power BI, SQL and Python projects", font=ImageFont.truetype("C:/Windows/Fonts/segoeui.ttf", 34), fill="#c4ced6")
     for i, p in enumerate(reversed(projects)):
         x = 1200 / len(projects)
         d.rectangle([i * x, 196, (i + 1) * x, 206], fill=p["stripe"])
@@ -278,7 +277,7 @@ def main():
     for tool in [None, *TOOLS]:
         (ROOT / (TOOLS[tool][0] if tool else "index.html")).write_text(page(projects, tool), encoding="utf-8", newline="\n")
     size = sum(f.stat().st_size for f in (ROOT / "images" / "thumbs").glob("*.webp"))
-    print(f"{len(projects)} projects, 5 pages, thumbnails {size / 1024:.0f} KB, notebook pages changed: {notebooks(projects)}")
+    print(f"{len(projects)} projects, {len(TOOLS) + 1} pages, thumbnails {size / 1024:.0f} KB, notebook pages changed: {notebooks(projects)}")
 
 
 if __name__ == "__main__":

@@ -662,18 +662,18 @@
     "keywords": "video games gaming gry komputerowe"
   },
   {
-    "title": "Twitter Trends",
+    "title": "80,793 Tweets About 25 Stocks",
     "date": "2023-02-28",
     "tool": "Power BI",
     "topics": [
-      "Sport & culture"
+      "Economy"
     ],
-    "text": "Twitter Trends is a feature on the social media platform Twitter that displays the most popular and widely discussed topics at any given time.",
+    "text": "A year of tweets about 25 stocks, to September 2022. Tesla alone takes 46% of them, more than three times as many as TSMC in second place. A treemap by company, a word cloud and a search box for reading the tweets themselves.",
     "image": "images/twitter.jpg",
     "alt": "Twitter Trends dashboard preview",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiYjM1ZDE3YTMtN2IzOC00YWQ1LWJhNWItYTNkNWRiNWNkOTNkIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
     "source": "https://github.com/kagap/powerbi/tree/main/tweets_trends",
-    "keywords": "social media media społecznościowe"
+    "keywords": "social media media społecznościowe twitter trends stocks shares tesla giełda akcje spółki tweety"
   },
   {
     "title": "Harry Potter Movie Scripts",
@@ -682,7 +682,7 @@
     "topics": [
       "Sport & culture"
     ],
-    "text": "The Harry Potter movies are a series of eight films based on the Harry Potter book series written by British author J.K. Rowling.",
+    "text": "All eight films in numbers. Harry speaks 26% of the 7,444 lines, more than Ron and Hermione together (23%). The films cost $1.36 billion to make and took $7.78 billion at the box office; Chamber of Secrets did best, with 8.8 times its budget.",
     "image": "images/harry_potter_movie.jpg",
     "alt": "Harry Potter Movie Scripts dashboard preview",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiZGFlMDc0YWMtZTVjOC00MTIzLTlmZWEtMTJlZjFlYjY0ODljIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
@@ -696,7 +696,7 @@
     "topics": [
       "Health & food"
     ],
-    "text": "Starting in 2014, Liam Quigley logged every slice of pizza he ate in New York on the Instagram account NYC Slice. The results presented below were collected from 464 sections. In eight years, the average price of a regular piece has increased from $2.52 to $3.00.",
+    "text": "464 slices of New York pizza that Liam Quigley logged on Instagram from 2014 to 2022. A plain slice went from $2.38 on average to $2.97, up 25%, and all of the rise came after 2020. A map shows where the slices were bought.",
     "image": "images/pizza_slices.jpg",
     "alt": "NYC Pizza Slice dashboard preview",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiNTAxNGM2ZmQtZmY1MS00Mjk3LWI0NWEtOGVmNjMwNWY5NzcyIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
@@ -710,7 +710,7 @@
     "topics": [
       "Society"
     ],
-    "text": "As we go through life we build personal relationships with different people – family, friends, coworkers, partners. These relationships, which are deeply important to all of us, evolve with time.",
+    "text": "Minutes a day that Americans spend with other people, by age. Time with friends peaks at 18 (138 minutes) and is down to 36 by the age of 40. Time with children peaks at 39. From the forties on, people are alone more and more: about 8 hours a day at 80.",
     "image": "images/timespend.jpg",
     "alt": "Who do we spend time with across our lifetime dashboard preview",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiODJiMjllYjAtNDA5NS00YWJiLWExZTMtMDBiMmQ3MzU5YTAzIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
@@ -724,7 +724,7 @@
     "topics": [
       "Economy"
     ],
-    "text": "The cost of living in different countries varies widely and is influenced by a number of factors such as the country's economy, its standard of living, availability and cost of resources, and its local currency value.",
+    "text": "Prices, rents and purchasing power in 139 countries in 2022. Living in Bermuda, the most expensive, costs more than seven times as much as in Pakistan, the cheapest. Switzerland is second for prices but first for what local pay can buy. Poland's index is 39, Germany's 66.",
     "image": "images/costliving.jpg",
     "alt": "Comparison of worldwide cost of living dashboard preview",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiZTJmMTg0MWEtOWRkNy00M2JlLTllNWMtMjg1ZWY5NjNmMDdkIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
@@ -738,7 +738,7 @@
     "topics": [
       "Society"
     ],
-    "text": "Understanding the military spending of different countries can help us gain insights into their geopolitical priorities, economic and political capabilities, and potential impact on global security and stability.",
+    "text": "The ten largest military budgets of 2021, from SIPRI data. The United States spent $768 billion (in 2020 dollars), more than the other nine together and 39% of the world total. Measured against the economy, Saudi Arabia leads the ten with 6.6% of GDP.",
     "image": "images/military.jpg",
     "alt": "Top 10 Countries by Military Spending dashboard preview",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiOWIxZGUxNTQtNmJkZS00NDVlLThhNDYtZmE3NTg3NDUyN2MxIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9",
@@ -1245,58 +1245,5 @@
     "url": "notebooks/chinook_sql.html",
     "source": "https://github.com/kagap/python_project/blob/main/mini_projects/09_chinook_sql/chinook_queries.sql",
     "keywords": "music shop database muzyka sklep baza"
-  },
-  {
-    "title": "Meat Production in Germany",
-    "date": "2023-03-06",
-    "tool": "Tableau",
-    "topics": [
-      "Health & food"
-    ],
-    "text": "Meat production in Germany fell sharply in 2022. The Federal Statistical Office (Destatis) reports that commercial slaughterhouses produced 7.0 million tonnes of meat in 2022, according to provisional results.",
-    "image": "images/germany_meat.jpg",
-    "alt": "Meat Production in Germany dashboard preview",
-    "url": "https://public.tableau.com/app/profile/kamil.molasy/viz/2023W10MeatProductioninGermany_16781344800680/Dashboard1?publish=yes",
-    "keywords": "agriculture food mięso niemcy"
-  },
-  {
-    "title": "Caffeine levels in high street coffees vary significantly",
-    "date": "2023-02-25",
-    "tool": "Tableau",
-    "topics": [
-      "Health & food"
-    ],
-    "text": "Where you buy your coffee from could make a big difference to your daily caffeine intake, with some high street coffees containing nearly five times as much caffeine as others.",
-    "image": "images/caffe.jpg",
-    "alt": "Caffeine levels in high street coffees dashboard preview",
-    "url": "https://public.tableau.com/app/profile/kamil.molasy/viz/makeovermonday2023w9/Dashboard1?publish=yes",
-    "keywords": "coffee drinks kawa"
-  },
-  {
-    "title": "Global Passenger Electric Vehicle Market Share",
-    "date": "2023-02-24",
-    "tool": "Tableau",
-    "topics": [
-      "Nature & energy",
-      "Cities & travel"
-    ],
-    "text": "The Global Passenger Electric Vehicle Market Share visualisation is a graphical representation of the market share of electric vehicles (EVs) in the global passenger vehicle market.",
-    "image": "images/electric_vehicle.jpg",
-    "alt": "Global Passenger Electric Vehicle Market Share dashboard preview",
-    "url": "https://public.tableau.com/app/profile/kamil.molasy/viz/ElectricVehicle_16772310439260/Dashboard1?publish=yes",
-    "keywords": "cars automotive ev electric samochody elektryczne"
-  },
-  {
-    "title": "Covid-19 Cases",
-    "date": "2023-02-22",
-    "tool": "Tableau",
-    "topics": [
-      "Health & food"
-    ],
-    "text": "The COVID-19 cases visualisation is a graphical representation of the number of cases of COVID-19, a highly contagious respiratory illness caused by the novel coronavirus.",
-    "image": "images/covid19.jpg",
-    "alt": "Covid-19 Cases dashboard preview",
-    "url": "https://public.tableau.com/app/profile/kamil.molasy/viz/Covid-19_16774826576180/Dashboard1?publish=yes",
-    "keywords": "pandemic coronavirus health pandemia koronawirus zdrowie"
   }
 ]
