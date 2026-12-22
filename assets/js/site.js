@@ -152,10 +152,22 @@
 		root.dataset.theme = dark ? "light" : "dark";
 		try { localStorage.setItem("theme", root.dataset.theme); } catch (e) { /* private window */ }
 	});
-	$("copy").addEventListener("click", function () {
-		var b = this, done = function (text) { b.textContent = text; setTimeout(function () { b.textContent = "Copy address"; }, 2500); };
-		if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(function () { done("Copied"); }, function () { done("Select it and copy"); });
-		else done("Select it and copy");
+	[].forEach.call(document.querySelectorAll("[data-copy]"), function (b) {
+		var said = function (text) { b.textContent = text; setTimeout(function () { b.textContent = "Copy address"; }, 2500); };
+		var older = function () {                      // where the clipboard is blocked: select the address and copy the selection
+			getSelection().selectAllChildren(b.closest(".ways, #contact").querySelector(".addr"));
+			var ok = false;
+			try { ok = document.execCommand("copy"); } catch (e) { /* not supported */ }
+			said(ok ? "Copied" : "Selected, press Ctrl+C");
+		};
+		b.addEventListener("click", function () {
+			if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(function () { said("Copied"); }, older); else older();
+		});
+	});
+	var write = $("write");                         // the "Email me" menu closes with Escape and with a click next to it
+	document.addEventListener("click", function (ev) { if (!write.contains(ev.target)) write.open = false; });
+	document.addEventListener("keydown", function (ev) {
+		if (ev.key === "Escape" && write.open) { write.open = false; write.querySelector("summary").focus(); }
 	});
 	if ("IntersectionObserver" in window) {
 		var past = false, end = false, foot = document.querySelector(".foot");      // the button must not cover the links in the footer

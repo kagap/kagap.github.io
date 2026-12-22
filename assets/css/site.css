@@ -59,6 +59,13 @@ img { display: block; max-width: 100%; }
 .hero h1 { font-weight: 900; font-size: clamp(2.4rem, 1.7rem + 3vw, 3.75rem); letter-spacing: -.015em; line-height: 1.05; }
 .hero p { max-width: 60ch; font-size: clamp(1.0625rem, 1rem + .4vw, 1.25rem); color: #d5dde3; }
 .acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.write { position: relative; }
+.write summary { cursor: pointer; list-style: none; }
+.write summary::-webkit-details-marker { display: none; }
+.ways { position: absolute; z-index: 15; top: calc(100% + 8px); left: 0; width: min(300px, calc(100vw - 2 * var(--gutter))); display: grid; gap: 10px; padding: 16px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shade-up); }
+.ways .btn:not(.main) { color: var(--ink); border-color: var(--line); }
+.ways .btn:not(.main):hover { background: var(--bg); border-color: var(--muted); }
+.addr { font-weight: 700; font-size: 1.125rem; overflow-wrap: anywhere; user-select: all; }
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 8px 20px; border: 1.5px solid #73828e; border-radius: 6px; background: transparent; color: #fff; font-weight: 700; text-decoration: none; }
 .btn:hover { border-color: #fff; background: var(--slate-2); }
 .btn.main { background: var(--amber); border-color: var(--amber); color: var(--slate); }
@@ -74,7 +81,7 @@ main { padding-block: clamp(24px, 3.5vw, 40px) 56px; }
 main:focus { outline: none; }
 main h2, .about h2 { font-weight: 900; font-size: clamp(1.5rem, 1.3rem + .9vw, 2rem); letter-spacing: -.01em; }
 .tools { margin-top: 14px; display: grid; gap: 12px; }
-html:not(.js) .find, html:not(.js) .topics, html:not(.js) .theme, html:not(.js) #copy { display: none; }
+html:not(.js) .find, html:not(.js) .topics, html:not(.js) .theme, html:not(.js) [data-copy] { display: none; }
 .find { position: relative; display: flex; align-items: center; }
 .find > svg { position: absolute; left: 15px; font-size: 1.25rem; color: var(--muted); pointer-events: none; }
 .find input { width: 100%; min-height: 50px; padding: 8px 50px 8px 46px; border: 1.5px solid var(--line); border-radius: 8px; background: var(--surface); box-shadow: var(--shade); appearance: none; }
@@ -137,7 +144,8 @@ html:not(.js) .find, html:not(.js) .topics, html:not(.js) .theme, html:not(.js) 
 .about p { margin-top: 12px; max-width: 65ch; }
 .mail { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; }
 #contact p { margin-top: 4px; }
-#contact p a { display: inline-block; padding: 8px 0; font-weight: 600; font-size: 1.125rem; }
+#contact p a { display: inline-block; padding: 8px 0; font-weight: 600; }
+#contact .addr { margin-top: 12px; }
 .foot { background: var(--slate); color: #d5dde3; }
 .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px; padding-block: 18px; }
 .foot ul { display: flex; flex-wrap: wrap; gap: 0 20px; }

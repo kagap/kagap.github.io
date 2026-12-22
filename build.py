@@ -22,6 +22,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent
 SITE = "https://kagap.github.io/"
 EMAIL = "k.molasy.km@gmail.com"
+GMAIL = f"https://mail.google.com/mail/?view=cm&fs=1&to={EMAIL}"
 LINKEDIN = "https://www.linkedin.com/in/kamil-molasy-5b8445165/"
 GITHUB = "https://github.com/kagap"
 THUMB = (720, 405)
@@ -162,7 +163,12 @@ def page(projects, tool):
 <h1>Kamil Molasy</h1>
 <p>I build dashboards and visualisations in Power BI, Tableau and Python, and query the data behind them in SQL, to turn public datasets into stories worth a second look.</p>
 <ul class="acts">
-<li><a class="btn main" href="mailto:{EMAIL}">Email me</a></li>
+<li><details class="write" id="write"><summary class="btn main">Email me</summary><div class="ways">
+<strong class="addr">{EMAIL}</strong>
+<button type="button" class="btn main" data-copy="{EMAIL}" aria-live="polite">Copy address</button>
+<a class="btn" href="{e(GMAIL)}" target="_blank" rel="noopener">Write in Gmail</a>
+<a class="btn" href="mailto:{EMAIL}">Open my email app</a>
+</div></details></li>
 <li><a class="btn" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></li>
 <li><a class="btn" href="{GITHUB}" target="_blank" rel="noopener">GitHub</a></li>
 </ul>
@@ -204,7 +210,8 @@ def page(projects, tool):
 </div>
 <div id="contact">
 <h2>Contact</h2>
-<p class="mail"><a href="mailto:{EMAIL}">{EMAIL}</a><button type="button" class="link" id="copy" data-copy="{EMAIL}">Copy address</button></p>
+<p class="addr">{EMAIL}</p>
+<p class="mail"><button type="button" class="link" data-copy="{EMAIL}" aria-live="polite">Copy address</button><a href="{e(GMAIL)}" target="_blank" rel="noopener">Write in Gmail</a><a href="mailto:{EMAIL}">Email app</a></p>
 <p><a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></p>
 <p><a href="{GITHUB}" target="_blank" rel="noopener">GitHub: kagap</a></p>
 </div>
