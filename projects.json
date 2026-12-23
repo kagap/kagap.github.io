@@ -1,5 +1,89 @@
 [
   {
+    "title": "Netflix Top 10: What the World Watched, 2021 to 2026",
+    "date": "2026-12-23",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "37% of the 12,710 titles on the weekly lists of 94 countries charted in one country only, and 38% of the hours on the global lists went to titles not in English. A cinema front with glowing bulbs and the pages as tickets, with a page about Poland.",
+    "image": "images/powerbi_netflix_top10.jpg",
+    "alt": "Netflix Top 10: What the World Watched, 2021 to 2026 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZWZlNzU1ZGYtMGFhZS00YzcyLWJjMTYtNjA3YmFlY2NhM2Q4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/NetflixTop10_2021_2026",
+    "keywords": "movies films series streaming tv filmy seriale kino polska"
+  },
+  {
+    "title": "US Flights in 2025: Who Was Late, and When",
+    "date": "2026-12-23",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "11% of the flights that leave between 5 and 8 in the morning arrive late, and 32% of those between 17 and 20. All 7 million domestic flights of 14 airlines on a split-flap board with gate signs: hours, airlines, airports, causes and the worst days.",
+    "image": "images/powerbi_us_flights.jpg",
+    "alt": "US Flights in 2025: Who Was Late, and When Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiY2MwYWExZTktZTZjYS00ODg5LWJiNTctM2RhMzhjZGE0YTZkIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/FlightDelays_US_2025",
+    "keywords": "airlines airports delays planes samoloty loty lotniska opóźnienia usa"
+  },
+  {
+    "title": "Fuel Prices in Europe, 2005 to 2026",
+    "date": "2026-12-23",
+    "tool": "Power BI",
+    "topics": [
+      "Economy"
+    ],
+    "text": "In the week of 14 December 2026 Poland had the cheapest petrol in the EU: 1.30 euros a litre against 1.74 on average, because tax is 34% of the price and not 49%. A petrol station with a lit price totem, fuel against tax, and Poland next to its neighbours.",
+    "image": "images/powerbi_fuel_prices.jpg",
+    "alt": "Fuel Prices in Europe, 2005 to 2026 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNGQwMWEwM2UtZDk3Yi00NDI2LTk5OTAtYjBmNjY3MGJlODk3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/FuelPrices_Europe_2005_2026",
+    "keywords": "petrol diesel lpg gas tax energy paliwo benzyna ceny paliw podatki polska"
+  },
+  {
+    "title": "Data Breaches: What Leaked, 2007 to 2026",
+    "date": "2026-12-23",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "Passwords were in 87% of the breaches added in 2016 and in 20% of those added in 2026, and half of all breaches became known more than 126 days after they happened. 1,060 breaches with 18.1 billion accounts as a case file with a red stamp.",
+    "image": "images/powerbi_data_breaches.jpg",
+    "alt": "Data Breaches: What Leaked, 2007 to 2026 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNWQ3NDVlYTItMTMzOC00YjcwLWFiNWYtMDk2NmIyNWNhMTlkIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/DataBreaches_HIBP_2007_2026",
+    "keywords": "security passwords privacy hacking have i been pwned wycieki danych hasła bezpieczeństwo"
+  },
+  {
+    "title": "World Heritage, 1978 to 2026",
+    "date": "2026-12-23",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "Almost half of the 1,273 UNESCO sites are in Europe and North America, while a quarter of those in the Arab States are in danger. An aqueduct at dusk with an arch for every page, and a map drawn from the sites.",
+    "image": "images/powerbi_world_heritage.jpg",
+    "alt": "World Heritage, 1978 to 2026 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiN2U2MGVhY2QtYjgwOC00ZTBlLWJjZGItOWY0NDdlZTExNjNjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WorldHeritage_UNESCO_1978_2026",
+    "keywords": "unesco monuments tourism culture nature zabytki dziedzictwo turystyka mapa"
+  },
+  {
+    "title": "The World's Chess Players, December 2026",
+    "date": "2026-12-23",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "A quarter of the 576,961 players on the FIDE list are under 20 and one in nine is a woman or a girl. India has the most players, Russia the most grandmasters, and the ten best of the United States are the strongest. The pages are the squares of a chessboard.",
+    "image": "images/powerbi_chess_players.jpg",
+    "alt": "The World's Chess Players, December 2026 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYzY2ODA2ZjYtN2Y4NS00ZmNiLWIyNGQtM2ViYWRjZDc5NjhjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ChessPlayers_FIDE_December2026",
+    "keywords": "chess fide rating grandmaster women szachy ranking arcymistrz szachiści"
+  },
+  {
     "title": "How Much Warmer Are 40 Big Cities? 1850 to 2026",
     "date": "2026-12-14",
     "tool": "Power BI",
