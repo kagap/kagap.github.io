@@ -1,5 +1,20 @@
 [
   {
+    "title": "The Dogs of New York",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Society"
+    ],
+    "text": "Bella is the most popular name, but among the dogs born in 2020 it is Luna. 357,677 licensed dogs with their names, breeds and neighbourhoods, and how the fashions change with the year of birth. The pages are bones on the lawn of a park.",
+    "image": "images/powerbi_nyc_dogs.jpg",
+    "alt": "The Dogs of New York Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNmE5NGUwYTEtNGM2OC00ZGRiLThjMDgtZTU1MmVlNmY4ZThjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/NycDogs_Licences_2014_2025",
+    "keywords": "new york dogs names breeds pets nowy jork psy imiona rasy zwierzęta",
+    "date": "2026-12-23"
+  },
+  {
     "title": "Netflix Top 10: What the World Watched, 2021 to 2026",
     "date": "2026-12-23",
     "tool": "Power BI",
