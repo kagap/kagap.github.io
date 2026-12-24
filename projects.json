@@ -1,5 +1,19 @@
 [
   {
+    "title": "The World's Wars, 1989 to 2025",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "The years 2020 to 2025 were already deadlier than the whole decade before: 1.26 million deaths against 0.97 million. 417,968 events of the Uppsala Conflict Data Program on a staff map, with countries, conflicts and the civilians killed.",
+    "image": "images/powerbi_world_wars.jpg",
+    "alt": "The World's Wars, 1989 to 2025 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMWZhNTk5NzItNTA1Ny00ZTY0LTgzNGEtY2UxOTJhOTAyNjlkIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WorldWars_UCDP_1989_2025",
+    "keywords": "war conflict deaths civilians ucdp ukraine sudan wojny konflikty ofiary ukraina",
+    "date": "2026-12-24"
+  },
+  {
     "title": "The Dogs of New York",
     "tool": "Power BI",
     "topics": [
