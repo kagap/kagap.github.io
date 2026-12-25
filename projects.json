@@ -1,5 +1,19 @@
 [
   {
+    "title": "US wind turbines have doubled in height",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "One in five American wind turbines ends within ten feet below the 500 foot line. The report draws the growing turbines to scale and maps all 77,839 of them: a quarter stand in Texas.",
+    "image": "images/powerbi_wind_turbines_usa.jpg",
+    "alt": "US wind turbines have doubled in height Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjRlOTM0MjktOTE1ZS00ZWM4LThiNzktOTIwNDFlMDAyNzM4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WindTurbinesUSA",
+    "keywords": "wind turbines wind power USA Texas energy renewables wiatraki energia wiatrowa prąd elektrownie wiatrowe OZE",
+    "date": "2026-12-25"
+  },
+  {
     "title": "The World's Wars, 1989 to 2025",
     "tool": "Power BI",
     "topics": [
