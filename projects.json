@@ -1,5 +1,20 @@
 [
   {
+    "title": "London's Animal Rescues: the Fire Brigade and the Cat",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Society"
+    ],
+    "text": "The London Fire Brigade went to 604 animals in 2019 and to 1,414 in 2025, and more than half of all calls are for a cat. A picture book with a cat on the roof, a fox in the fence and a dog in a pond, and London drawn from the rescues.",
+    "image": "images/powerbi_london_rescues.jpg",
+    "alt": "London's Animal Rescues: the Fire Brigade and the Cat Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYjgxNzcwOGQtMDZhNi00YzFhLWJjMmEtNDA0NGFiODMyMzM3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/LondonRescues_LFB_2009_2026",
+    "keywords": "london fire brigade cats dogs animals londyn straż pożarna koty psy zwierzęta",
+    "date": "2026-12-25"
+  },
+  {
     "title": "US wind turbines have doubled in height",
     "tool": "Power BI",
     "topics": [
