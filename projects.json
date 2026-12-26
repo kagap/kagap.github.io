@@ -1,5 +1,19 @@
 [
   {
+    "title": "Skyscrapers of the World",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "Only 26 of these towers date from 1933 to 1949, and 96 from 2017 alone. 3,165 skyscrapers in 85 countries by year, height, city and architect; of those over 300 metres 68 stand in China and 24 in the United States. The pages are floors of one drawn tower.",
+    "image": "images/powerbi_skyscrapers.jpg",
+    "alt": "Skyscrapers of the World Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYjYzNzJmOTItNjViNS00MGIwLWE2ZjQtMmM2MTQ5NTU1NGU3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Skyscrapers",
+    "keywords": "skyscrapers towers architecture cities height wieżowce drapacze chmur architektura miasta",
+    "date": "2026-12-26"
+  },
+  {
     "title": "When New York's dogs bite",
     "tool": "Power BI",
     "topics": [
