@@ -134,7 +134,7 @@ def page(projects, tool):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}images/og.png">
+<meta property="og:image" content="{SITE}images/og.png?v={ver("images/og.png")}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -237,7 +237,8 @@ def link_preview(projects):
     if out.exists():
         return
     im = Image.new("RGB", (1200, 630), "#1f272e")
-    pick = [p for p in projects if p["tool"] == "Power BI"][:9]
+    bi = [p for p in projects if p["tool"] == "Power BI"]
+    pick = ([p for p in bi if p.get("pick")] + [p for p in bi if not p.get("pick")])[:6]      # two rows of three fit
     w, h, gap = 392, 220, 12
     for i, p in enumerate(pick):
         t = Image.open(ROOT / "images" / "thumbs" / (Path(p["image"]).stem + ".webp")).resize((w, h), Image.LANCZOS)
