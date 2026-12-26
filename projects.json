@@ -1,5 +1,20 @@
 [
   {
+    "title": "The Pulse of Melbourne",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Society"
+    ],
+    "text": "At 8 in the morning three times as many people walk past a sensor on a working day as at the weekend; at midnight it is the other way round. 647 million passages at 101 sensors, and an isometric city with a tower for every hour of the week.",
+    "image": "images/powerbi_melbourne_pulse.jpg",
+    "alt": "The Pulse of Melbourne Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjkxMzY2MGItYmM2NC00NTAzLWFiM2YtNzY0OGFjMGMwY2QwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/MelbournePulse",
+    "keywords": "melbourne pedestrians walking city sensors australia piesi ruch miasto australia godziny",
+    "date": "2026-12-26"
+  },
+  {
     "title": "Birds Against Aeroplanes, 1990 to 2026",
     "tool": "Power BI",
     "topics": [
