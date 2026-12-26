@@ -1,5 +1,19 @@
 [
   {
+    "title": "Climbing the Himalaya, 1905 to 2026",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "In the 1970s 23% of the climbers above base camp reached the top and 4% died; in the 2020s it is 67% and 0.45%. 11,956 expeditions as a woodcut in blue and red: the pages climb one mountain, from the valley to the summit of Everest.",
+    "image": "images/powerbi_himalaya_climbs.jpg",
+    "alt": "Climbing the Himalaya, 1905 to 2026 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiOWYxMTg5NzQtNWMyZC00MzlkLTk0MWUtNTFhNjRlZGU1ZDgxIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/HimalayaClimbs_1905_2026",
+    "keywords": "everest mountains climbing nepal expeditions himalaje góry wspinaczka wyprawy ośmiotysięczniki",
+    "date": "2026-12-26"
+  },
+  {
     "title": "London's Animal Rescues: the Fire Brigade and the Cat",
     "tool": "Power BI",
     "topics": [
