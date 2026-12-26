@@ -1,5 +1,20 @@
 [
   {
+    "title": "Birds Against Aeroplanes, 1990 to 2026",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy",
+      "Cities & travel"
+    ],
+    "text": "The mourning dove is hit most often, but the Canada goose costs the most: 268 million dollars, with damage in 46% of the strikes. 363,477 collisions of aircraft with wildlife on an airfield seen from above, with the key numbers painted on the runways.",
+    "image": "images/powerbi_wildlife_strikes.jpg",
+    "alt": "Birds Against Aeroplanes, 1990 to 2026 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiOGQ5MWI2YTMtNzFiNS00ZDQwLWEzMmMtNTM2MjA2NWM0YTAyIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WildlifeStrikes_FAA_1990_2026",
+    "keywords": "birds planes aviation airports safety faa ptaki samoloty lotnictwo lotniska",
+    "date": "2026-12-26"
+  },
+  {
     "title": "Climbing the Himalaya, 1905 to 2026",
     "tool": "Power BI",
     "topics": [
