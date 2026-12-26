@@ -1,5 +1,19 @@
 [
   {
+    "title": "From Natalia to Nikodem: Names in Poland",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "5,079 boys were named Leon in 2025; in 2000 there were 32. 9.9 million children and 4,614 first names since 2000, with the fashions, the short and long names and the favourites of each voivodeship.",
+    "image": "images/powerbi_polish_names.jpg",
+    "alt": "From Natalia to Nikodem: Names in Poland Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiY2JkZDQ1ZDUtZjEzYy00NzdiLThiMWEtOGRjNjRkZTIxZTA2IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/PolishFirstNames",
+    "keywords": "first names poland babies births imiona polska dzieci nikodem natalia antoni leon moda",
+    "date": "2026-12-26"
+  },
+  {
     "title": "Skyscrapers of the World",
     "tool": "Power BI",
     "topics": [
