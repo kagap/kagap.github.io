@@ -1,5 +1,20 @@
 [
   {
+    "title": "When New York's dogs bite",
+    "tool": "Power BI",
+    "topics": [
+      "Society",
+      "Cities & travel"
+    ],
+    "text": "New York counted 5,049 dog bites in 2025, almost twice as many as in 2020, and four in ten reports do not name the breed. A map, a calendar and the dogs behind 39,082 reports since 2015: Saturdays in summer are the worst.",
+    "image": "images/powerbi_dog_bites_nyc.jpg",
+    "alt": "When New York's dogs bite Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjc3NDZhZmMtOTk0YS00ZjcyLWFmYmItMDQzNDk0NDUyY2I4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/DogBitesNYC",
+    "keywords": "dogs dog bites New York breeds boroughs health psy pogryzienia Nowy Jork rasy psów",
+    "date": "2026-12-26"
+  },
+  {
     "title": "The Pulse of Melbourne",
     "tool": "Power BI",
     "topics": [
