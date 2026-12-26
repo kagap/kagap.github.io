@@ -8,6 +8,9 @@ images/thumbs/, the picture for link previews (images/og.png) and, in the notebo
 
 To add a project: put its picture in images/, add an entry to projects.json and run the script. "keywords" are extra words (English and Polish) that the
 search box should find the project by; they are not shown. "pick": true puts a project first on the home page. Needs Pillow.
+
+A project with a date in the future is in the pages already, but hidden: assets/js/site.js shows its card, and counts it, from that day on (the date of the
+visitor's computer). So nothing has to run for a new project to appear. Run the script again now and then, for the numbers that visitors without JavaScript see.
 """
 import colorsys
 import hashlib
@@ -26,6 +29,7 @@ GMAIL = f"https://mail.google.com/mail/?view=cm&fs=1&to={EMAIL}"
 LINKEDIN = "https://www.linkedin.com/in/kamil-molasy-5b8445165/"
 GITHUB = "https://github.com/kagap"
 THUMB = (720, 405)
+TODAY = date.today().isoformat()
 FIRST = 12                                                   # cards shown before "Show more" (site.js uses the same number)
 # tool: (page, label of the main button, label of the source link)
 TOOLS = {
@@ -84,7 +88,8 @@ def card(p, page_tool, pos):
     source = f'<a class="source" href="{e(p["source"])}" target="_blank" rel="noopener">{src_label}<span class="vh"> of {e(p["title"])} (opens in a new tab)</span></a>' if "source" in p else ""
     off = page_tool and p["tool"] != page_tool
     lazy = "" if pos < 3 else ' loading="lazy"'
-    return f"""<li class="card" data-tool="{e(p["tool"])}" data-topics="{e("|".join(p["topics"]))}" data-order="{p["order"]}" data-words="{e(p.get("keywords", ""))}"{' data-pick' if p.get("pick") else ''}{' hidden' if off else ''}>
+    later = p["date"] > TODAY
+    return f"""<li class="card" data-tool="{e(p["tool"])}" data-topics="{e("|".join(p["topics"]))}" data-order="{p["order"]}" data-words="{e(p.get("keywords", ""))}"{' data-pick' if p.get("pick") else ''}{f' data-from="{p["date"]}"' if later else ''}{' hidden' if off or later else ''}>
 <div class="shot"><img src="images/thumbs/{Path(p["image"]).stem}.webp" width="{THUMB[0]}" height="{THUMB[1]}" alt="{e(p["alt"])}"{lazy} decoding="async"></div>
 <div class="body">
 <p class="meta"><span>{e(p["tool"])}</span><time datetime="{p["date"]}">{d.strftime("%b %Y")}</time><span class="start">Good place to start</span></p>
@@ -98,7 +103,8 @@ def card(p, page_tool, pos):
 
 def page(projects, tool):
     """One page: tool is None for the home page."""
-    counts = {t: sum(p["tool"] == t for p in projects) for t in TOOLS}
+    out = [p for p in projects if p["date"] <= TODAY]            # the ones that visitors see today
+    counts = {t: sum(p["tool"] == t for p in out) for t in TOOLS}
     name = tool or "All"
     if tool:
         title = f"{tool} projects | Kamil Molasy"
@@ -106,15 +112,15 @@ def page(projects, tool):
         ordered = [p for p in projects if p["tool"] == tool] + [p for p in projects if p["tool"] != tool]
     else:
         title = "Kamil Molasy | Data portfolio"
-        desc = f"{len(projects)} data projects by Kamil Molasy: Power BI dashboards, Python and SQL notebooks, built from public datasets."
+        desc = f"{len(out)} data projects by Kamil Molasy: Power BI dashboards, Python and SQL notebooks, built from public datasets."
         ordered = [p for p in projects if p.get("pick")] + [p for p in projects if not p.get("pick")]
     url = SITE + (TOOLS[tool][0] if tool else "")
     ver = lambda f: hashlib.md5((ROOT / f).read_bytes()).hexdigest()[:8]
     chips = "".join(
-        f'<li><a href="{TOOLS[t][0] if t else "./"}" data-tool="{e(t)}"{" aria-current=\"page\"" if (t or None) == tool else ""}>{e(t or "All")} <span class="n">{counts[t] if t else len(projects)}</span></a></li>'
+        f'<li><a href="{TOOLS[t][0] if t else "./"}" data-tool="{e(t)}"{" aria-current=\"page\"" if (t or None) == tool else ""}>{e(t or "All")} <span class="n">{counts[t] if t else len(out)}</span></a></li>'
         for t in ["", *TOOLS])
     topics = "".join(f'<li><button type="button" data-topic="{e(t)}" data-key="{slug(t)}" aria-pressed="false">{e(t)} <span class="n"></span></button></li>' for t in TOPICS)
-    stripes = "".join(f'<i style="background:{p["stripe"]}"></i>' for p in reversed(projects))
+    stripes = "".join(f'<i style="background:{p["stripe"]}"></i>' for p in reversed(out))
     cards = "\n".join(card(p, tool, i) for i, p in enumerate(ordered))
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -182,7 +188,7 @@ def page(projects, tool):
 <div class="find">
 <svg><use href="#i-find"/></svg>
 <label class="vh" for="q">Search the projects</label>
-<input id="q" type="search" placeholder="Search {len(projects)} projects: prices, weather, football…" autocomplete="off" enterkeyhint="search">
+<input id="q" type="search" placeholder="Search {len(out)} projects: prices, weather, football…" autocomplete="off" enterkeyhint="search">
 <button type="button" id="clear" aria-label="Clear the search" hidden><svg><use href="#i-x"/></svg></button>
 </div>
 <ul class="chips" id="by-tool" aria-label="Filter by tool">{chips}</ul>
@@ -273,11 +279,11 @@ def main():
         assert p["tool"] in TOOLS and p["topics"] and set(p["topics"]) <= set(TOPICS), p["title"]
         p["order"] = i
         p["stripe"] = stripe(thumb(p))
-    link_preview(projects)
+    link_preview([p for p in projects if p["date"] <= TODAY])
     for tool in [None, *TOOLS]:
         (ROOT / (TOOLS[tool][0] if tool else "index.html")).write_text(page(projects, tool), encoding="utf-8", newline="\n")
     size = sum(f.stat().st_size for f in (ROOT / "images" / "thumbs").glob("*.webp"))
-    print(f"{len(projects)} projects, {len(TOOLS) + 1} pages, thumbnails {size / 1024:.0f} KB, notebook pages changed: {notebooks(projects)}")
+    print(f"{len(projects)} projects ({sum(p['date'] > TODAY for p in projects)} with a later date), {len(TOOLS) + 1} pages, thumbnails {size / 1024:.0f} KB, notebook pages changed: {notebooks(projects)}")
 
 
 if __name__ == "__main__":

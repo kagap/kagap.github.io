@@ -9,6 +9,11 @@
 	var topicButtons = [].slice.call(document.querySelectorAll("#by-topic button"));
 	var norm = function (s) { return s.toLowerCase().replace(/ł/g, "l").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim(); };
 
+	/* ---- a card with a later date (data-from, see build.py) waits outside the page until its day comes */
+	var now = new Date(), today = [now.getFullYear(), ("0" + (now.getMonth() + 1)).slice(-2), ("0" + now.getDate()).slice(-2)].join("-");
+	[].slice.call(grid.querySelectorAll("[data-from]")).forEach(function (el) { if (el.dataset.from > today) el.remove(); });
+	input.placeholder = input.placeholder.replace(/\d+/, grid.children.length);
+
 	var cards = [].map.call(grid.children, function (el, home) {
 		var topics = el.dataset.topics.split("|"), source = el.querySelector(".source");
 		return {

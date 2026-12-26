@@ -12,7 +12,8 @@
     "url": "https://app.powerbi.com/view?r=eyJrIjoiNGJkOTgwMjMtZjhiNi00YjAyLTkzNTktZjdkYjM1ZGUzMTAwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
     "source": "https://github.com/kagap/powerbi/tree/main/ParkingTicketsLA",
     "keywords": "parking tickets los angeles cars fines mandaty parkowanie los angeles auta kary",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "pick": true
   },
   {
     "title": "Butterflies of Europe",
@@ -26,7 +27,8 @@
     "url": "https://app.powerbi.com/view?r=eyJrIjoiZTVkMDEyOWItZDQxYi00Yjk5LWE3ZmQtNTllNmQxMjE2Y2UzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
     "source": "https://github.com/kagap/powerbi/tree/main/ButterfliesEurope",
     "keywords": "butterflies insects nature gbif europe motyle owady przyroda europa",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "pick": true
   },
   {
     "title": "From Natalia to Nikodem: Names in Poland",
@@ -40,7 +42,8 @@
     "url": "https://app.powerbi.com/view?r=eyJrIjoiY2JkZDQ1ZDUtZjEzYy00NzdiLThiMWEtOGRjNjRkZTIxZTA2IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
     "source": "https://github.com/kagap/powerbi/tree/main/PolishFirstNames",
     "keywords": "first names poland babies births imiona polska dzieci nikodem natalia antoni leon moda",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "pick": true
   },
   {
     "title": "Skyscrapers of the World",
@@ -54,7 +57,8 @@
     "url": "https://app.powerbi.com/view?r=eyJrIjoiYjYzNzJmOTItNjViNS00MGIwLWE2ZjQtMmM2MTQ5NTU1NGU3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
     "source": "https://github.com/kagap/powerbi/tree/main/Skyscrapers",
     "keywords": "skyscrapers towers architecture cities height wieżowce drapacze chmur architektura miasta",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "pick": true
   },
   {
     "title": "When New York's dogs bite",
@@ -69,7 +73,8 @@
     "url": "https://app.powerbi.com/view?r=eyJrIjoiZjc3NDZhZmMtOTk0YS00ZjcyLWFmYmItMDQzNDk0NDUyY2I4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
     "source": "https://github.com/kagap/powerbi/tree/main/DogBitesNYC",
     "keywords": "dogs dog bites New York breeds boroughs health psy pogryzienia Nowy Jork rasy psów",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "pick": true
   },
   {
     "title": "The Pulse of Melbourne",
@@ -84,7 +89,8 @@
     "url": "https://app.powerbi.com/view?r=eyJrIjoiZjkxMzY2MGItYmM2NC00NTAzLWFiM2YtNzY0OGFjMGMwY2QwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
     "source": "https://github.com/kagap/powerbi/tree/main/MelbournePulse",
     "keywords": "melbourne pedestrians walking city sensors australia piesi ruch miasto australia godziny",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "pick": true
   },
   {
     "title": "Birds Against Aeroplanes, 1990 to 2026",
@@ -113,7 +119,8 @@
     "url": "https://app.powerbi.com/view?r=eyJrIjoiOWYxMTg5NzQtNWMyZC00MzlkLTk0MWUtNTFhNjRlZGU1ZDgxIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
     "source": "https://github.com/kagap/powerbi/tree/main/HimalayaClimbs_1905_2026",
     "keywords": "everest mountains climbing nepal expeditions himalaje góry wspinaczka wyprawy ośmiotysięczniki",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "pick": true
   },
   {
     "title": "London's Animal Rescues: the Fire Brigade and the Cat",
@@ -142,7 +149,8 @@
     "url": "https://app.powerbi.com/view?r=eyJrIjoiZjRlOTM0MjktOTE1ZS00ZWM4LThiNzktOTIwNDFlMDAyNzM4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
     "source": "https://github.com/kagap/powerbi/tree/main/WindTurbinesUSA",
     "keywords": "wind turbines wind power USA Texas energy renewables wiatraki energia wiatrowa prąd elektrownie wiatrowe OZE",
-    "date": "2026-12-25"
+    "date": "2026-12-25",
+    "pick": true
   },
   {
     "title": "The World's Wars, 1989 to 2025",
@@ -269,7 +277,6 @@
     "alt": "How much warmer are 40 big cities Power BI dashboard preview",
     "url": "https://app.powerbi.com/view?r=eyJrIjoiZDlkM2I0NzItMGI2Yi00NmU3LTg3YzItMWI4ZmIwMzg2MTYzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
     "source": "https://github.com/kagap/powerbi/tree/main/CityWarming_NOAA_1850_2026",
-    "pick": true,
     "keywords": "weather climate temperature global warming pogoda klimat temperatura ocieplenie miasta"
   },
   {
