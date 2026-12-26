@@ -1,5 +1,1578 @@
 [
   {
+    "title": "Every seat to space since Gagarin",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "Half of all seats to space, 810 of 1,610, were on the Space Shuttle. The report follows 789 people from 1961 to December 2026: their ships and countries, long stays, spacewalks and the growing share of women and tourists.",
+    "image": "images/powerbi_astronauts.jpg",
+    "alt": "Every seat to space since Gagarin Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODhmNjYyN2ItMDJiOC00YTEwLTk2YWMtMGRkMjk4MjI4NWIzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Astronauts",
+    "keywords": "astronauts astronauci kosmonauci space kosmos spacewalk Space Shuttle Soyuz ISS Moon Księżyc rockets",
+    "date": "2027-04-14"
+  },
+  {
+    "title": "How healthy are America's bridges?",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Economy"
+    ],
+    "text": "Nearly one bridge in five in Iowa is in poor condition, but only one in a hundred in Nevada. The report maps the road bridges of the USA, 624,193 in all, by age, material, traffic, owner and the marks of the inspectors.",
+    "image": "images/powerbi_bridges_usa.jpg",
+    "alt": "How healthy are America's bridges? Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMDZkNTM0ZTgtYWUxNS00NWZjLThjNGEtYTRkMDYzNDVlMzdkIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/BridgesUSA",
+    "keywords": "bridges roads infrastructure USA map engineering mosty drogi infrastruktura mapa",
+    "date": "2027-04-13"
+  },
+  {
+    "title": "Beach litter: 218 pieces on 100 metres",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "A typical 100 metres of beach on the North-East Atlantic holds 218 pieces of litter, and the EU threshold is 20. Shotgun cartridges turn up in half of all surveys, while cotton bud sticks fell by 78% from 2018 to 2023.",
+    "image": "images/powerbi_beach_litter.jpg",
+    "alt": "Beach litter: 218 pieces on 100 metres Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZGMyNmRjNTAtZTE2My00ZDNlLTljNzktM2M2ZWEzODFjMjRmIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/BeachLitter",
+    "keywords": "beach litter plastic ocean OSPAR pollution plaża śmieci plastik morze zanieczyszczenie",
+    "date": "2027-04-12"
+  },
+  {
+    "title": "Who makes the cheese of Europe",
+    "tool": "Power BI",
+    "topics": [
+      "Health & food",
+      "Economy"
+    ],
+    "text": "Denmark made 87 kilos of cheese for each of its people in 2024, four times the average of 29 countries. The report cuts Europe's cheese by kind and by animal, and shows growth since 1960 and the months when Irish dairies nearly stop.",
+    "image": "images/powerbi_cheese_europe.jpg",
+    "alt": "Who makes the cheese of Europe Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMzc4OGJmYWItNjA1NS00NjFlLWI1MTAtZWE1NDg0MDYwNDc0IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CheeseEurope",
+    "keywords": "cheese Europe dairy milk Eurostat Denmark food ser nabiał mleko Europa",
+    "date": "2027-04-11"
+  },
+  {
+    "title": "The families of 3,944 comets",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "One spacecraft that watches the Sun, SOHO, gave its name to 1,463 of the 3,944 comets in the NASA/JPL database. The report shows their families, orbits, finders and records, from near misses of the Sun to two visitors from other stars.",
+    "image": "images/powerbi_comets.jpg",
+    "alt": "The families of 3,944 comets Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYmFkODU3ZDUtZGUxYy00Nzg5LWFlNDItMjA4MTE5MWQ0MWVkIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Comets",
+    "keywords": "comets orbits Sun SOHO NASA astronomy space komety orbity kosmos astronomia Halley",
+    "date": "2027-04-10"
+  },
+  {
+    "title": "81 thousand Polish monuments on a map",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture",
+      "Cities & travel"
+    ],
+    "text": "On a single day, 1 July 1965, 913 monuments in Warsaw entered the Polish register. This report shows all 81,279 entries by kind, century and material, from 7,843 churches and 419 castles to 254 windmills and the cemeteries of many faiths.",
+    "image": "images/powerbi_monuments_poland.jpg",
+    "alt": "81 thousand Polish monuments on a map Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMGY4ODI0OTUtZGJkYS00MTAzLWFjZWUtNTQxNmYxYmVjZDhkIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/MonumentsPoland",
+    "keywords": "monuments zabytki heritage dziedzictwo churches kościoły palaces pałace kamienice cemeteries cmentarze Polska",
+    "date": "2027-04-09"
+  },
+  {
+    "title": "800,000 years of air in one line",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "In 800,000 years of ice from Antarctica, no sample from before 1750 has more than 299 parts of CO2 in a million; in 2025 the air had 427. Four black pages with one glowing line each show the climb, the seasons and the pace.",
+    "image": "images/powerbi_carbon_air.jpg",
+    "alt": "800,000 years of air in one line Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNTQ3OTRlYzAtMDcxZC00ZDY1LTlmYTktYmExNWE1NWZjYmRlIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CarbonAir",
+    "keywords": "CO2 carbon dioxide Mauna Loa ice core climate atmosphere Antarctica dwutlenek węgla rdzeń lodowy klimat powietrze",
+    "date": "2027-04-08"
+  },
+  {
+    "title": "The dams of the USA and their hazards",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy",
+      "Society"
+    ],
+    "text": "If one of 16,367 American dams failed, people would probably die, and 2,785 of these dams are rated poor or unsatisfactory. The report shows 91,622 dams by purpose, age, height and hazard, from farm ponds to the Hoover Dam.",
+    "image": "images/powerbi_dams_usa.jpg",
+    "alt": "The dams of the USA and their hazards Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMTgxZjYwZDktMjBjYy00ZmEzLWE5ZWMtNGE3MTE2ZTVkMDQ2IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/DamsUSA",
+    "keywords": "dams USA reservoirs hydropower flood control hazard infrastructure zapory tamy zbiorniki wodne powódź",
+    "date": "2027-04-07"
+  },
+  {
+    "title": "French museums: a few giants, many small ones",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture",
+      "Cities & travel"
+    ],
+    "text": "Only nine of the 884 French museums that reported 2024 have over a million visits a year, but together they receive 44% of all 71 million. The report shows a map, 24 years of visits, winners and losers since 2019, themes and free entries.",
+    "image": "images/powerbi_museums_france.jpg",
+    "alt": "French museums: a few giants, many small ones Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMTQyZWI3MDgtYjE1My00M2QxLWIzODQtMzllOTIxMDVhMjk5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Museums",
+    "keywords": "museums France Louvre Versailles visitors culture art muzea Francja Luwr zwiedzający kultura",
+    "date": "2027-04-06"
+  },
+  {
+    "title": "Cocktails in a can",
+    "tool": "Power BI",
+    "topics": [
+      "Economy",
+      "Health & food"
+    ],
+    "text": "In one Maryland county, sales of canned cocktails jumped from 1,374 cases to 90,527 between 2019 and 2026, counted over the same five months. Beer fell by 17% and wine by 27%, while tequila went up by 68%.",
+    "image": "images/powerbi_county_cocktails.jpg",
+    "alt": "Cocktails in a can Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjZiM2FlYTgtODJkYy00Y2NjLThhOTktMmY0ZTEyZDA0YzkxIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CountyCocktails",
+    "keywords": "alcohol alkohol cocktails koktajle beer piwo wine wino tequila wódka sales sprzedaż",
+    "date": "2027-04-05"
+  },
+  {
+    "title": "Charging points of France on a circuit board",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy",
+      "Cities & travel"
+    ],
+    "text": "Only 15% of the public charging points in France are very fast, but they hold 64% of all charging power. The report maps 161,367 points and shows who runs the fast ones and which plug is on its way out.",
+    "image": "images/powerbi_chargers_france.jpg",
+    "alt": "Charging points of France on a circuit board Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMGQxNTUyZmMtMmU3MC00YmE5LThlNGYtZjg2OTQ3MjI2ZTgxIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ChargersFrance",
+    "keywords": "charging points electric cars France fast charging CHAdeMO CCS Tesla ładowarki samochody elektryczne Francja szybkie ładowanie",
+    "date": "2027-04-04"
+  },
+  {
+    "title": "The cosmic web and the galaxies that build it",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "Among red galaxies with a clear shape 58% are ellipticals, among blue ones only 1%. The report maps the threads of the cosmic web and counts 25.6 million votes that volunteers of Galaxy Zoo gave to 660,521 galaxies.",
+    "image": "images/powerbi_galaxy_zoo.jpg",
+    "alt": "The cosmic web and the galaxies that build it Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZDU1M2Q4ZmEtYmRmMy00YzdiLTljZDMtMjQxNjQyZjYzZjk5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/DeepSky",
+    "keywords": "galaxies galaktyki space kosmos Galaxy Zoo cosmic web spiral quasars kwazary SDSS astronomy astronomia",
+    "date": "2027-04-03"
+  },
+  {
+    "title": "Fish stocking in New York State",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy",
+      "Sport & culture"
+    ],
+    "text": "One lake, Oneida Lake, received 72% of the 3.2 billion fish released in New York State from 2011 to 2025. Almost all were tiny walleye, so the report also shows 108.6 million trout, salmon and other fish by county, month and size.",
+    "image": "images/powerbi_fish_stocking_ny.jpg",
+    "alt": "Fish stocking in New York State Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNDY1ZWFmZDItYjZiNy00OGVmLTgxMTUtYzMzMGE1NjVkY2Q2IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/FishStockingNY",
+    "keywords": "fish fishing trout salmon walleye New York lakes ryby wędkarstwo pstrąg łosoś zarybianie",
+    "date": "2027-04-02"
+  },
+  {
+    "title": "Europe's airports on a boarding pass",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "Reus airport near Barcelona had 10 passengers in February 2025 and 231,290 in August. Istanbul leads the list with 84.5 million, Krakow has 58% more passengers than in 2019, and Berlin has 27% fewer than its two old airports had.",
+    "image": "images/powerbi_airports_europe.jpg",
+    "alt": "Europe's airports on a boarding pass Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMGM3ZTY1ODQtOTFmNy00M2E5LThjMTQtZmE3YTZlZGE5NjVkIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/AirportsEurope",
+    "keywords": "airports flights passengers Europe Eurostat Istanbul travel lotniska loty pasażerowie Kraków podróże",
+    "date": "2027-04-01"
+  },
+  {
+    "title": "El Nino 2026 against 77 years of data",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "In autumn 2026 the middle of the Pacific was 2.73 degrees warmer than normal, the highest value of the Oceanic Nino Index since 1950. The seasons of 77 years are woven into one blanket, with 23 El Ninos, 20 La Ninas and a race of the giants.",
+    "image": "images/powerbi_el_nino.jpg",
+    "alt": "El Nino 2026 against 77 years of data Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZTZiNzQzODYtZjQ1YS00ZmIzLWIwOGMtNjRmNjgwMzdkMGViIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ElNino",
+    "keywords": "El Nino La Nina Pacific ocean climate NOAA temperature Pacyfik klimat ocean temperature pogoda anomalia",
+    "date": "2027-03-31"
+  },
+  {
+    "title": "What France plays in its clubs",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture",
+      "Society"
+    ],
+    "text": "Women hold 85% of the horse riding licences in France, but only 10% in football. The report counts 16.5 million licences by sport, age and region, and shows which sports won and lost since 2019.",
+    "image": "images/powerbi_french_sports_licences.jpg",
+    "alt": "What France plays in its clubs Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMmNkYjQxMDYtYWVlZC00MTc5LThjYmUtNTliMDIwYmIzODBmIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/FrenchSports",
+    "keywords": "France sport licences football tennis horse riding women in sport Francja kluby sportowe jeździectwo kobiety w sporcie regiony",
+    "date": "2027-03-30"
+  },
+  {
+    "title": "How late is the TGV?",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "More than half of the fast trains from Paris to Stuttgart came late in the last 12 months, but only 8% from Zurich to Paris. The report shows 121 lines and the causes of delays; January to September 2026 was the worst since 2015.",
+    "image": "images/powerbi_fast_trains_france.jpg",
+    "alt": "How late is the TGV? Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYjdmZDdjNDQtZmQwMC00NDc2LTllNGUtMDYwMGUwNWEwYzEzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/FastTrainsFrance",
+    "keywords": "TGV trains pociągi delays opóźnienia punctuality punktualność France Francja Paris Paryż SNCF",
+    "date": "2027-03-29"
+  },
+  {
+    "title": "A Roman floor of 42,573 ancient places",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture",
+      "Society"
+    ],
+    "text": "More than one in four ancient islands is lost: we know the name, but not the place. The report lays 42,573 towns, villas, forts and temples as stones of a Roman floor and shows how the map more than doubles under Rome.",
+    "image": "images/powerbi_ancient_places.jpg",
+    "alt": "A Roman floor of 42,573 ancient places Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNGJiNGI2MDUtOGMwYi00NmYyLWFjYzYtZDZmOGFjYTIwYTgzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/AncientPlaces",
+    "keywords": "ancient world Rome Greece archaeology mosaic map Pleiades starożytność Rzym Grecja archeologia mozaika",
+    "date": "2027-03-28"
+  },
+  {
+    "title": "A million mosquitoes in the trap",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy",
+      "Cities & travel"
+    ],
+    "text": "In one week of July 1990 a single trap near Edmonton caught 15,180 female mosquitoes, while the average catch is 136. Light traps since 1990 show boom and bust: dry summers bring 12 females per catch, wet ones 167.",
+    "image": "images/powerbi_mosquitoes_edmonton.jpg",
+    "alt": "A million mosquitoes in the trap Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiY2UzZGJmNmItYzA5Mi00ZmEwLWI1MGItZTYxYTU0YTIxZTEwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/MosquitoesEdmonton",
+    "keywords": "mosquitoes Edmonton Canada insects traps rain summer komary owady Kanada deszcz lato",
+    "date": "2027-03-27"
+  },
+  {
+    "title": "A record made of dots: 75 years of genres",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "Mozart has 6,207 works in the Discogs database, three times as many as Elvis Presley with 2,001. The report counts 2.6 million works by genre, style and year, and shows how rock and electronic music took over from jazz and pop.",
+    "image": "images/powerbi_music_styles.jpg",
+    "alt": "A record made of dots: 75 years of genres Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMGNiZWM1NmMtMTYxNC00Y2VmLWE2YjYtNWYxYTYxYTgwNGZkIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/MusicStyles",
+    "keywords": "music Discogs genres rock electronic jazz vinyl Mozart muzyka gatunki płyty style muzyczne",
+    "date": "2027-03-26"
+  },
+  {
+    "title": "The ozone hole: every spring in colour",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "The ozone hole of 2026 was the largest on average since 2015, although the gases behind it have been falling for over 20 years. On its biggest day, 9 September 2000, it covered 29.9 million square kilometres.",
+    "image": "images/powerbi_ozone_hole.jpg",
+    "alt": "The ozone hole: every spring in colour Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjVmYzU3NDktMTg0NC00N2RiLWJlNGItODg1ZmIxMDYxZWUwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/OzoneHole",
+    "keywords": "ozone hole ozone layer NASA CFC Antarctic atmosphere NOAA dziura ozonowa warstwa ozonowa freony Antarktyda atmosfera",
+    "date": "2027-03-25"
+  },
+  {
+    "title": "18 people in a French cinema",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture",
+      "Economy"
+    ],
+    "text": "An average film show in France sold 18 tickets in 2025, against 52 in 1982. Only 12% of the 2,060 cinemas are multiplexes, but they sell 57% of all tickets, while more than half of the cinemas have a single screen.",
+    "image": "images/powerbi_cinemas_france.jpg",
+    "alt": "18 people in a French cinema Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMDc1MzVlYjYtYWI0Zi00MzdkLThlN2QtYWRlYWEwYzM3YTVlIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CinemasFrance",
+    "keywords": "cinema France tickets film multiplex CNC kino Francja bilety filmy widzowie",
+    "date": "2027-03-24"
+  },
+  {
+    "title": "Where Chicago mends its roads",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Society"
+    ],
+    "text": "On its busiest day, 20 March 2019, the city of Chicago filled 8,473 potholes. The report follows 2.8 million repaired holes since 2019 by street, area and month, and shows how frosty winters and long waits fit in.",
+    "image": "images/powerbi_potholes_chicago.jpg",
+    "alt": "Where Chicago mends its roads Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjk0ODE5OTQtYWYwMS00NjEzLTkzNTktODg5MTQ0ZWIzZDA3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/PotholesChicago",
+    "keywords": "Chicago potholes roads road repair winter frost city services dziury w drogach naprawa dróg zima mróz",
+    "date": "2027-03-23"
+  },
+  {
+    "title": "When a pet reacts to its medicine",
+    "tool": "Power BI",
+    "topics": [
+      "Health & food",
+      "Nature & energy"
+    ],
+    "text": "In 2013 one flea remedy, spinosad, was named in half of all reports on animal medicines in the United States. The report counts 1.38 million reports by animal, breed, sign and substance; a report does not prove the cause.",
+    "image": "images/powerbi_pet_medicines.jpg",
+    "alt": "When a pet reacts to its medicine Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODRhYTc4NzktMmNlNi00NDU4LWE5MjctOWFjMTI1NTc1OTk3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/PetMedicines",
+    "keywords": "pets dogs cats veterinary medicines side effects FDA leki zwierzęta psy koty weterynarz",
+    "date": "2027-03-22"
+  },
+  {
+    "title": "Level crossings: where cars meet trains",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Society"
+    ],
+    "text": "In the dark, about one crash in three at American level crossings is a road user who runs into the train. Accidents fell from 13,557 in 1978 to 2,274 in 2025, but each one is more often deadly.",
+    "image": "images/powerbi_rail_crossings_usa.jpg",
+    "alt": "Level crossings: where cars meet trains Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYmE5ODU0NzctYjIwNS00OWU3LWIzYjktOGZmZTFmMzljOGVjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/RailCrossingsUSA",
+    "keywords": "trains level crossing accidents safety USA map pociągi przejazd kolejowy wypadki bezpieczeństwo",
+    "date": "2027-03-21"
+  },
+  {
+    "title": "Who saw a crocodile? 2,669 calls",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Small crocodiles are taken away more often than big ones: 11 of 100 reports of animals between 1 and 2 metres end with a removal, 5 of 100 between 4 and 5 metres. The 2,669 reports from Queensland are most common in October.",
+    "image": "images/powerbi_crocodiles_queensland.jpg",
+    "alt": "Who saw a crocodile? 2,669 calls Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMzI2Y2VhYmEtYjgwMC00ZDYzLWE2YWYtMmMzMzY1NWZkYzllIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CrocodilesQueensland",
+    "keywords": "crocodiles Queensland Australia wildlife CrocWatch linocut krokodyle Australia zwierzęta przyroda linoryt",
+    "date": "2027-03-20"
+  },
+  {
+    "title": "The night Chicago's speed limit got stricter",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Society"
+    ],
+    "text": "On 28 February 2021 Chicago's speed cameras recorded 1,451 violations, and the next day 12,036, because fines now began at 6 miles an hour over the limit. The report shows 29 million speed and red light violations since 2014.",
+    "image": "images/powerbi_speed_cameras_chicago.jpg",
+    "alt": "The night Chicago's speed limit got stricter Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZTIwNjhkODMtOWY0Yy00NjZjLThiNDAtYTczZTliZmU1YmYwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SpeedCamerasChicago",
+    "keywords": "Chicago speed cameras red light cameras speeding traffic road safety fotoradary prędkość mandaty czerwone światło bezpieczeństwo na drogach",
+    "date": "2027-03-19"
+  },
+  {
+    "title": "Sea ice: 48 years, two poles, one calendar",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Every record low for a day of the calendar in the Arctic is from 2010 or later. In the Antarctic a single year, 2023, holds 261 of the 365 record lows, only nine years after the largest ice cover ever measured there.",
+    "image": "images/powerbi_sea_ice.jpg",
+    "alt": "Sea ice: 48 years, two poles, one calendar Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNWUyOGNlNTgtOTMxMS00MzJkLWI3MzItOWQ3ZTFjNzZiODM1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SeaIce",
+    "keywords": "sea ice Arctic Antarctic climate satellite NSIDC records lód morski Arktyka Antarktyda klimat rekordy",
+    "date": "2027-03-18"
+  },
+  {
+    "title": "Where the biggest stadiums are",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture",
+      "Cities & travel"
+    ],
+    "text": "Eleven stadiums hold 100,000 people or more, and eight of them are for American college football. The map shows 608 giants in 98 countries, and 29 of them have more places than their town has people.",
+    "image": "images/powerbi_stadiums_of_the_world.jpg",
+    "alt": "Where the biggest stadiums are Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYTdjMzlhNjktYmNmOC00M2VmLWI2M2QtZTExZWY1OGY4MzQ2IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Stadiums",
+    "keywords": "stadiums capacity football American football cricket world map Wikipedia GeoNames stadiony pojemność piłka nożna mapa świata",
+    "date": "2027-03-17"
+  },
+  {
+    "title": "Coffee: growers, sellers, drinkers",
+    "tool": "Power BI",
+    "topics": [
+      "Economy",
+      "Health & food"
+    ],
+    "text": "Switzerland reports no coffee harvest, yet it sold more coffee abroad in 2024 than Colombia. Three in ten beans come from Brazil, and Vietnam went from 4,100 tonnes in 1961 to 2 million, one bean in six.",
+    "image": "images/powerbi_coffee_world.jpg",
+    "alt": "Coffee: growers, sellers, drinkers Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiY2Y3NmQ2NTktYjc1MS00ZDJkLTljNzgtZDU3NGE0OGI2MDFmIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CoffeeWorld",
+    "keywords": "coffee Brazil Vietnam Switzerland export FAO trade kawa Brazylia Wietnam handel Bauhaus",
+    "date": "2027-03-16"
+  },
+  {
+    "title": "Who recycles in Europe",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy",
+      "Society"
+    ],
+    "text": "Germany recycles 69% of its town waste, while Romania recycles only 12%. Lithuania went from 2% in 2004 to 53% in 2024. A person in the EU now throws away 513 kg a year, and 106 kg of it goes to landfill.",
+    "image": "images/powerbi_waste_europe.jpg",
+    "alt": "Who recycles in Europe Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMzkwOTU0NmItMWNhMi00NGM2LTlkZDYtYWMyY2RhNzUwMTgzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WasteEurope",
+    "keywords": "waste śmieci recycling recykling landfill wysypisko packaging opakowania plastic plastik food waste Eurostat",
+    "date": "2027-03-15"
+  },
+  {
+    "title": "3,000 French stations on one map",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "Just 52 of the 2,998 railway stations in France carry half of all passengers, while 118 had none at all in 2025. Maps, regions, ten years of growth and almost six years of cleaning checks show where trains are busy and where they are not.",
+    "image": "images/powerbi_stations_france.jpg",
+    "alt": "3,000 French stations on one map Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYzE2MDIyZDktNGE3Ny00ZWU5LWIyYjgtNTI5ZDFjZGNkZDQ5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/StationsFrance",
+    "keywords": "France Francja trains pociągi stations dworce passengers pasażerowie SNCF map mapa",
+    "date": "2027-03-14"
+  },
+  {
+    "title": "Avalanches in the Swiss Alps",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy",
+      "Sport & culture"
+    ],
+    "text": "When an avalanche catches one person alone, 45% die if they are fully buried and only 2% if they are not. The report shows 4,868 accidents since 1970 by slope, altitude, danger level and winter, and deaths back to 1936.",
+    "image": "images/powerbi_swiss_avalanches.jpg",
+    "alt": "Avalanches in the Swiss Alps Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiY2JhMmExM2QtODE1Ny00ZmQyLWExYzQtYjk3NWExNDgxOGQ3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SwissAvalanches",
+    "keywords": "avalanche lawina Switzerland Szwajcaria Alps Alpy snow śnieg skiing narty mountains góry",
+    "date": "2027-03-13"
+  },
+  {
+    "title": "How Europe spends its day",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "Women in 11 European countries spend 85 minutes a day more than men on the home, shopping and care. A ring of 2,880 dots shows the whole day in steps of ten minutes, from sleep to work, meals and evening television.",
+    "image": "images/powerbi_day_in_europe.jpg",
+    "alt": "How Europe spends its day Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZWQ0M2FjZmQtZjY0Yi00NDI2LWFjZmMtMjAyOTVhZDIzNTVjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/DayInEurope",
+    "keywords": "time use sleep housework television Europe Eurostat czas sen obowiązki domowe telewizja Europa doba",
+    "date": "2027-03-12"
+  },
+  {
+    "title": "Every railway station in Switzerland",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "Just 32 of 1,095 Swiss stations handle half of all people who get on and off trains, and Zürich HB alone counts 449,800 a day. The map shows work stations that go quiet at the weekend and mountain stops that fill up.",
+    "image": "images/powerbi_swiss_stations.jpg",
+    "alt": "Every railway station in Switzerland Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYWJkYTY3Y2YtMjRiMi00ZWIzLWFiMzAtNWRiYmIwN2Y1MmM4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SwissStations",
+    "keywords": "Switzerland Szwajcaria railway kolej stations dworce trains pociągi passengers pasażerowie SBB Zürich",
+    "date": "2027-03-11"
+  },
+  {
+    "title": "Sixty years of marriage in Europe",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "In 1989 the marriage rate in Sweden jumped from 5.2 to 12.8 per 1,000 people, and a year later it was 4.7. Across the EU the rate has halved since 1964, brides are older, and 41% of children are born outside marriage.",
+    "image": "images/powerbi_weddings_europe.jpg",
+    "alt": "Sixty years of marriage in Europe Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMzQ0MmI1NmQtMjgzZC00ZGZkLTgyOTQtZTE3ODZlNmZlYTYyIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WeddingsEurope",
+    "keywords": "marriage małżeństwa wedding śluby divorce rozwody Europe Europa Eurostat demography demografia",
+    "date": "2027-03-10"
+  },
+  {
+    "title": "Six in ten lakes are in Canada",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Of 1.43 million lakes in the world, 62% are in Canada, but the Caspian Sea alone holds 40% of all lake water. The report maps every lake of 0.1 square kilometres or more by size, depth, height above the sea and latitude.",
+    "image": "images/powerbi_world_lakes.jpg",
+    "alt": "Six in ten lakes are in Canada Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiM2ZiZmU2NDUtOTNkYy00Mzk5LTk5NTAtNGEyNmFlOGRkNmM3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WorldLakes",
+    "keywords": "lakes jeziora Canada Kanada Caspian Sea Morze Kaspijskie Baikal water woda geography geografia depth",
+    "date": "2027-03-09"
+  },
+  {
+    "title": "Why Dutch trains stop, painted in De Stijl",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "Of 62,540 disruptions of Dutch trains since 2011, 31% began with a broken down train, and half of those were over in 27 minutes. A strike takes 19.6 hours in the median, and 42% of all slippery rails come in November, when the leaves fall.",
+    "image": "images/powerbi_dutch_trains.jpg",
+    "alt": "Why Dutch trains stop, painted in De Stijl Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZGFkOWQwODQtNGM2ZS00OWM0LTk3OWYtZTg2MTk2YzJlM2U2IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/DutchTrains",
+    "keywords": "trains railway Netherlands delays disruptions strike De Stijl pociągi kolej Holandia awarie opóźnienia",
+    "date": "2027-03-08"
+  },
+  {
+    "title": "Fourteen giants, climbed in 15 years",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "All 14 main peaks over 8,000 m were first climbed between 1950 and 1964. The report maps 104,744 mountains from Wikidata: the highest point of 196 countries, the peaks that stand alone, first ascents and heights by latitude.",
+    "image": "images/powerbi_world_mountains.jpg",
+    "alt": "Fourteen giants, climbed in 15 years Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMzQ0ZWU3NmEtNGQ0Zi00Yzg3LThiMWQtMWI1MDMxNjc2ZTA3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WorldMountains",
+    "keywords": "mountains góry Mount Everest K2 Himalayas Himalaje peaks szczyty first ascent wspinaczka geography geografia",
+    "date": "2027-03-07"
+  },
+  {
+    "title": "3,963 Emoji on One Smiley",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "Half of all emoji only add a skin tone. Every basic emoji is a dot of the smiling face, with the year it came, the parts it is made of, its keywords and how often people look it up in Wikipedia.",
+    "image": "images/powerbi_emoji.jpg",
+    "alt": "3,963 Emoji on One Smiley Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiOGVlM2U5YmYtZWU0Yi00YTNhLWFmOTAtYzhjOTY0ZDUzNjU3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/EmojiWorld",
+    "keywords": "emoji unicode smiley language emotikony buźki emotki język telefon",
+    "date": "2027-03-06"
+  },
+  {
+    "title": "A Year of Shooting Stars",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "Two days, 13 and 14 December 2025, brought 28,412 Geminids. 966,072 meteors caught by a network of cameras in one year: where in the sky the showers come from, how fast they are and which ones make fireballs.",
+    "image": "images/powerbi_meteor_showers.jpg",
+    "alt": "A Year of Shooting Stars Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZTVjNDk0MzctZDQ5NS00NTY1LWExOTYtMjg5N2YzMDYxYTQxIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/MeteorShowers",
+    "keywords": "meteors perseids geminids shooting stars space spadające gwiazdy meteory perseidy geminidy noc",
+    "date": "2027-03-05"
+  },
+  {
+    "title": "56,208 famous dead in one newspaper",
+    "tool": "Power BI",
+    "topics": [
+      "Society",
+      "Sport & culture"
+    ],
+    "text": "Two of three famous dead were born since 1800, and fewer than one in five is a woman. An old newspaper prints 56,208 lives from Pantheon and shows how fame moved from the throne to the stadium. Los Angeles saw 193 of them born and 1,077 die.",
+    "image": "images/powerbi_famous_people.jpg",
+    "alt": "56,208 famous dead in one newspaper Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZDQxNDZjMzQtNjExZC00NTZkLWIzMjgtOGQ4M2Y3MWRiZjIxIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/FamousPeople",
+    "keywords": "famous people history biography newspaper Pantheon Wikipedia women professions sławni ludzie historia gazeta kobiety",
+    "date": "2027-03-04"
+  },
+  {
+    "title": "What Is in the Lipstick?",
+    "tool": "Power BI",
+    "topics": [
+      "Health & food"
+    ],
+    "text": "Titanium dioxide is in 87% of the products reported. 36,972 cosmetic products that companies in California reported for a chemical on the state's list, by brand, kind and substance. A report does not mean that a product is unsafe.",
+    "image": "images/powerbi_cosmetics.jpg",
+    "alt": "What Is in the Lipstick? Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODhiM2QzNTYtNjEzNi00Njc0LWIyODQtOGY0NTJlNzg4Mjc3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CosmeticsChemicals",
+    "keywords": "cosmetics makeup lipstick chemicals california kosmetyki szminka makijaż skład chemia",
+    "date": "2027-03-03"
+  },
+  {
+    "title": "Five Thousand Years of Solar Eclipses",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "The longest total eclipse comes in 2186 and lasts 7 minutes 29 seconds. All 11,898 eclipses of the Sun from 2000 BCE to 3000, their families as rows of dots, and the total ones ahead, starting on 2 August 2027.",
+    "image": "images/powerbi_solar_eclipses.jpg",
+    "alt": "Five Thousand Years of Solar Eclipses Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYzk0Yjk1ZDYtNGE4YS00ZjIyLTg3YWItNmU4ZGFmN2IwMDUwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SolarEclipses",
+    "keywords": "solar eclipse sun moon saros nasa zaćmienie słońca księżyc 2027 astronomia",
+    "date": "2027-03-02"
+  },
+  {
+    "title": "US honey bees: 1.3 million hives lost",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy",
+      "Economy"
+    ],
+    "text": "American beekeepers lost 1.3 million hives in 2025 and still had 6% more a year later, because they made 1.45 million new ones. The honey harvest was half of that in 1993, and North Dakota alone made 27% of it.",
+    "image": "images/powerbi_honey_bees_usa.jpg",
+    "alt": "US honey bees: 1.3 million hives lost Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNjMyNTdjYWYtYzU1OS00Mzc3LTlkZjEtMmQ2ZGY0NjMwYzRiIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/HoneyBeesUSA",
+    "keywords": "honey bees honey beekeeping varroa USDA agriculture pszczoły miód pszczelarstwo ule rolnictwo",
+    "date": "2027-03-01"
+  },
+  {
+    "title": "Rat Patrol: New York",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Health & food"
+    ],
+    "text": "Inspectors saw signs of rats on 13% of first visits in 2019 and on 29% in 2021. 2.2 million inspections since 2010, drawn as a cut through a New York street: by year, month, area and clue. The numbers depend on where inspectors go.",
+    "image": "images/powerbi_rats_nyc.jpg",
+    "alt": "Rat Patrol: New York Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjAyODcwZDMtNmQ2Ni00MjJkLTlkODAtOWJkNzM5MzA4MjM1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/RatsNYC",
+    "keywords": "rats new york inspections city health szczury nowy jork kontrole miasto zdrowie",
+    "date": "2027-02-28"
+  },
+  {
+    "title": "Penguins of Antarctica",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "All ten watched Adélie colonies near the Antarctic Peninsula shrank, while 20 of 27 in the Ross Sea grew. 906 colonies of six species at 716 places, with the counts of nests and chicks over the years.",
+    "image": "images/powerbi_penguins.jpg",
+    "alt": "Penguins of Antarctica Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzAwODA2ZmYtNDJjNi00YmExLTk0MjktYmQ5ZDFiNjhiMDVkIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/PenguinsAntarctica",
+    "keywords": "penguins antarctica adelie emperor climate pingwiny antarktyda klimat kolonie lód",
+    "date": "2027-02-27"
+  },
+  {
+    "title": "Castles and Palaces of Europe",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Sport & culture"
+    ],
+    "text": "The castles peak in the 13th century, the palaces in the 19th. 83,959 castles, chateaux, palaces and forts from Wikidata, on a map coloured by the kind that leads in each place, with the ruins and the ones that are gone.",
+    "image": "images/powerbi_castles.jpg",
+    "alt": "Castles and Palaces of Europe Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYzZlNzM0NjEtZTA5NC00MzllLTg0ZWQtYTkzMGY1ZDFhODMxIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Castles",
+    "keywords": "castles palaces europe history ruins architecture zamki pałace europa historia ruiny",
+    "date": "2027-02-26"
+  },
+  {
+    "title": "Hail over America as a comic book",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "People do not measure hail, they compare it: 83% of 414,347 reports since 1955 use just four sizes, a penny, a nickel, a quarter or a golf ball. Drawn as a comic book, with a map of the big stones, the hours, the months and the states.",
+    "image": "images/powerbi_hail_usa.jpg",
+    "alt": "Hail over America as a comic book Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzM4MTNiOTQtNzBkOS00ZGQ4LWExYjgtMDU4ODhkN2QwNWRmIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/HailUSA",
+    "keywords": "hail storms weather USA NOAA comic book map grad gradobicia burze pogoda komiks",
+    "date": "2027-02-25"
+  },
+  {
+    "title": "A Billion Recalled Vehicles",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Economy"
+    ],
+    "text": "A car drawn from 1,027 dots, one for every million vehicles called back in the USA since 1966. 26,640 recalls by part, maker and year; one in five is now repaired with new software.",
+    "image": "images/powerbi_car_recalls.jpg",
+    "alt": "A Billion Recalled Vehicles Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiODkxOTNiNWMtZDQzNi00MWRkLWFjOWMtODYzNWQ5NzRmYWY2IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CarRecallsUSA",
+    "keywords": "car recalls safety airbags ford software auta akcje serwisowe usterki samochody naprawa",
+    "date": "2027-02-24"
+  },
+  {
+    "title": "Video Games Since 1947",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "Shoot 'em ups fell from 14% of the games to under 1%, role-playing games grew from 2% to 12%. 143,178 titles in Wikidata by year, genre, platform, country and series, told as five levels of an 8-bit world with towers of blocks.",
+    "image": "images/powerbi_video_games.jpg",
+    "alt": "Video Games Since 1947 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNGIxMmI4YTQtMWQxZi00YmFmLTgzYTEtZmY2YTExMDVlOTNiIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/VideoGames",
+    "keywords": "video games consoles nintendo playstation arcade steam gry wideo konsole komputerowe retro",
+    "date": "2027-02-23"
+  },
+  {
+    "title": "Fires at home, drawn on a floor plan",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "More than half of the 477,556 home fires in England since 2010 began in the kitchen, but a fire in the bedroom hurts someone more often: 24% against 15%. Each dot on the floor plan stands for 200 fires, room by room.",
+    "image": "images/powerbi_home_fires_england.jpg",
+    "alt": "Fires at home, drawn on a floor plan Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYmNlYmVhNDEtNzZiYS00NzZhLWFkOWEtZDBmOWMwNzk4YzA0IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/HomeFiresEngland",
+    "keywords": "fire home kitchen smoke alarm England safety pożar dom kuchnia czujnik dymu Anglia bezpieczeństwo",
+    "date": "2027-02-22"
+  },
+  {
+    "title": "Glaciers: Twenty Years of Melting",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "6,258 cubic kilometres of ice went in twenty years, a quarter of it in Alaska. 205,120 glaciers from space and 61 measured on foot, which have had no year of gain since 1987.",
+    "image": "images/powerbi_glaciers.jpg",
+    "alt": "Glaciers: Twenty Years of Melting Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNmNkNTQzMTMtMGFmOC00YmE1LWFiMTgtM2M2YTE2OGFmOWY0IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Glaciers",
+    "keywords": "glaciers ice climate alaska melting lodowce lód klimat topnienie alaska góry",
+    "date": "2027-02-21"
+  },
+  {
+    "title": "Roller Coasters and Their Parks",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Sport & culture"
+    ],
+    "text": "36 large parks fell from 256 million visitors in 2019 to 78 million in 2020. 1,386 roller coasters and 2,838 parks from Wikidata by country, maker, height and year, all on one track; the list is not complete and says where.",
+    "image": "images/powerbi_roller_coasters.jpg",
+    "alt": "Roller Coasters and Their Parks Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMjc0YTU0YjctMTg5ZS00OTQ5LWJmYjItNzhmZGQ1OTZkMjE3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/RollerCoasters",
+    "keywords": "roller coasters amusement parks theme parks wikidata disneyland energylandia kolejki górskie parki rozrywki rollercoaster",
+    "date": "2027-02-20"
+  },
+  {
+    "title": "What 140,000 People Call the Colours",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "Fuchsia was spelt right only one time in seven. 3.3 million answers to one question, what colour is this, with the names people agree on, the ones they argue about and the words used more with or without a Y chromosome.",
+    "image": "images/powerbi_colour_names.jpg",
+    "alt": "What 140,000 People Call the Colours Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMGNmNmNlMjktZjU5MC00MjhiLWFmMzItNmViYTVkYTVjMjdkIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ColourNames",
+    "keywords": "colours names survey xkcd language kolory nazwy barw ankieta język fuksja",
+    "date": "2027-02-19"
+  },
+  {
+    "title": "Where France puts up its guests",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "The rural Vendée on the Atlantic can take almost as many guests as Paris: 196,097 against 197,151. The report counts 21,403 classified hotels, campsites and other places by stars, size and region.",
+    "image": "images/powerbi_hotels_france_facade.jpg",
+    "alt": "Where France puts up its guests Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMmY5M2Y0NTAtYmE4Yi00ZjhjLTk4NzktMGFiMzZkMDM5NjU5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/HotelsFrance",
+    "keywords": "hotels campsites France Paris tourism stars hotele kempingi Francja turystyka",
+    "date": "2027-02-18"
+  },
+  {
+    "title": "Wild Orchids of Europe",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "The giant orchid is found in March, autumn lady's-tresses in September. 4.5 million records of 102 species on a map of squares, with a calendar, the way of spring to the north and the bee orchids.",
+    "image": "images/powerbi_orchids.jpg",
+    "alt": "Wild Orchids of Europe Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiN2Y1YzZkNzYtZDdjZS00OWNlLWIxNzQtNmY3MDVjYjRmYjc1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/OrchidsEurope",
+    "keywords": "orchids flowers plants europe meadow gbif storczyki kwiaty rośliny łąka europa",
+    "date": "2027-02-17"
+  },
+  {
+    "title": "Stolen Bikes of Toronto",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Society"
+    ],
+    "text": "One stolen bike in a hundred is marked as recovered. 41,411 thefts since 2014 by place, month and colour, told on photocopied notices with tear-off strips: July has six times as many as February, and one bike in three is black.",
+    "image": "images/powerbi_bike_thefts.jpg",
+    "alt": "Stolen Bikes of Toronto Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNjIxZjQwYzAtNjE4ZS00OWQ5LThkZTQtNDM0NGM5YmE4N2MwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/BikeTheftsToronto",
+    "keywords": "bikes theft toronto police cycling rowery kradzieże toronto policja miasto",
+    "date": "2027-02-16"
+  },
+  {
+    "title": "Sharks: 3.2 Million Records",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Eight in ten species of hammerhead are threatened, against one in ten catsharks. 525 species of shark by place, depth and risk; the richest square of the sea lies off south-eastern Australia with 96 of them.",
+    "image": "images/powerbi_sharks.jpg",
+    "alt": "Sharks: 3.2 Million Records Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMDExYmIwMjMtYThmNi00MWVjLTkxZDUtYmJjZjlmNWQwYjRiIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Sharks",
+    "keywords": "sharks ocean marine obis endangered rekiny ocean morze zagrożone gatunki",
+    "date": "2027-02-15"
+  },
+  {
+    "title": "Weather forecast for a holiday on Mars",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "On the warmest day the sand of Gale crater reached 25 °C, and on the coldest night it fell to minus 136 °C. Travel posters show 14 years of weather from the Curiosity rover, with the dust storm of 2018 and the thin air.",
+    "image": "images/powerbi_mars_weather.jpg",
+    "alt": "Weather forecast for a holiday on Mars Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMTczZmIzMDUtNmU5Yy00N2JlLWIzZTQtYWM0YWQxNGExMWE0IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/MarsWeather",
+    "keywords": "Mars weather Curiosity rover Gale crater NASA REMS dust storm pogoda łazik burza pyłowa kosmos",
+    "date": "2027-02-14"
+  },
+  {
+    "title": "Mushrooms of Europe",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Two thirds of all mushroom records fall in August, September and October. 9.3 million records by month, country and species, with the chanterelle, the penny bun and the death cap. Not a guide for the basket.",
+    "image": "images/powerbi_mushrooms.jpg",
+    "alt": "Mushrooms of Europe Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZGQ4NWE4MWQtNzI5Zi00ZjVmLWE5NjYtZGM0ZGZkYTA4YWVhIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/MushroomsEurope",
+    "keywords": "mushrooms fungi forest gbif europe grzyby las kurka borowik muchomor europa",
+    "date": "2027-02-13"
+  },
+  {
+    "title": "Wrecks Around Ireland",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "On one day, 9 February 1861, 121 ships were lost. 17,981 wrecks in the Irish inventory by year, month, cargo and kind of ship; the worst year is 1917, and the commonest name is Mary.",
+    "image": "images/powerbi_shipwrecks.jpg",
+    "alt": "Wrecks Around Ireland Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiOGRkOTU2YjEtZjYxYy00MDZkLWIwNDUtYzY5ZTMwZWE2Y2E4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Shipwrecks",
+    "keywords": "shipwrecks ireland sea storms ships sonar wraki statki irlandia morze sztorm historia",
+    "date": "2027-02-12"
+  },
+  {
+    "title": "America's National Parks",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Nature & energy"
+    ],
+    "text": "Great Smoky Mountains has more than twice the visits of any other park: 11.5 million in 2025. The 64 parks month by month since 1979, with the ten that take half of all visits and the quiet ones in Alaska.",
+    "image": "images/powerbi_national_parks.jpg",
+    "alt": "America's National Parks Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMWE2ZjU5ZDQtY2MyMC00YmRjLTkxN2YtMmJiOGQxYTI0ODE4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/NationalParks",
+    "keywords": "national parks usa visitors yellowstone grand canyon parki narodowe turystyka ameryka",
+    "date": "2027-02-11"
+  },
+  {
+    "title": "1.3 million craters, counted one by one",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "The far side of the Moon has twice as many craters of 5 km and more as the side we see. Three open lists show 1,296,796 craters by size, side, depth and age, and where their names come from.",
+    "image": "images/powerbi_moon_craters.jpg",
+    "alt": "1.3 million craters, counted one by one Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMzAyNjkwNDUtZmJkMS00Njc4LWExNTMtMzY0NzI3ZjIxZGY2IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/MoonCraters",
+    "keywords": "Moon craters far side near side lunar impact names Księżyc kratery kosmos nazwy głębokość",
+    "date": "2027-02-10"
+  },
+  {
+    "title": "Jersey City by Shared Bike",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "In 2025 people made a million trips, most of them on electric bikes since 2024. 7.1 million rides since 2015 by station, hour, month and length, with the year when short trips turned into long ones.",
+    "image": "images/powerbi_jersey_city_bikes.jpg",
+    "alt": "Jersey City by Shared Bike Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiOTdiMmQ0OGItYTJlNS00MzMxLWJmNzYtYzRmODJhMWI2MzA1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/JerseyCityBikes",
+    "keywords": "bike sharing jersey city transport cycling rowery miejskie rower publiczny komunikacja miasto",
+    "date": "2027-02-09"
+  },
+  {
+    "title": "California Burning Since 1878",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "The six seasons from 2020 to 2025 burned more land in California than any whole decade before. 23,257 wildfires on a map by period, cause and month; 19 of the 47 giants came since 2020, and lightning burned more than any other known cause.",
+    "image": "images/powerbi_california_fires.jpg",
+    "alt": "California Burning Since 1878 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYmI5ZjFmMjUtNWQ5MC00Y2FlLTg0YzctMzYxYmU3OTZkNjVjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CaliforniaFires",
+    "keywords": "wildfires california climate fire pożary kalifornia lasy klimat ogień",
+    "date": "2027-02-08"
+  },
+  {
+    "title": "Magic Cards in Five Colours",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "A third of blue creatures can fly and almost no green ones. 32,605 cards of Magic: The Gathering by colour, cost, rarity and creature, shown as a spell book with every ten cards a dot on its cover. Unofficial fan content, without pictures of the cards.",
+    "image": "images/powerbi_magic_cards.jpg",
+    "alt": "Magic Cards in Five Colours Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYjQyNDZlMzgtOTMwYi00ODA0LWJlYWMtOWQ2ZWE2NzU0NjNlIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/MagicCards",
+    "keywords": "magic the gathering cards game fantasy scryfall karty gra fantastyka kolory mtg",
+    "date": "2027-02-07"
+  },
+  {
+    "title": "4,953 calls about oil, chemicals and whales",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Fifty-four calls to the oil spill experts of NOAA were about a whale. The log of 4,953 incidents shows that diesel is reported more than twice as often as crude oil, and that half of the known amounts are under 3,500 gallons.",
+    "image": "images/powerbi_oil_spills.jpg",
+    "alt": "4,953 calls about oil, chemicals and whales Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNTdiNGNkOTUtN2RmYi00ZTliLTlhODgtMjBhOWU0ZDg2Y2FjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/OilSpills",
+    "keywords": "oil spill sea diesel crude oil NOAA whale ship wyciek ropy morze ropa wieloryb statek",
+    "date": "2027-02-06"
+  },
+  {
+    "title": "The Colours of 8,835 Stars",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "Along the Milky Way one star in three is blue, far away from it only one in twenty. The stars of the Bright Star Catalogue by colour, light, distance and constellation; 99% of them shine stronger than the Sun.",
+    "image": "images/powerbi_star_colours.jpg",
+    "alt": "The Colours of 8,835 Stars Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiOGNjZDM2MjUtYTM2Yi00NWJiLWFmMGItNGZiNTVkYTNkZTFlIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/StarColours",
+    "keywords": "stars colours milky way constellations sirius gwiazdy kolory droga mleczna gwiazdozbiory kosmos",
+    "date": "2027-02-05"
+  },
+  {
+    "title": "Coral Reefs in Hot Water",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "In 2024 heat put 202 of 214 reef regions at the level where corals bleach; in 1986 it was 23. Forty years of heat stress measured by satellites, with the record of every region, on a reef where fish swim over the pages.",
+    "image": "images/powerbi_coral_reefs.jpg",
+    "alt": "Coral Reefs in Hot Water Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMmFiYmZlM2UtMzM5NC00NGJmLWFiMWQtOWRhMzJjMDk2YTE5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CoralReefs",
+    "keywords": "coral reef bleaching ocean climate noaa heat rafy koralowe ocean klimat ocieplenie bielenie",
+    "date": "2027-02-04"
+  },
+  {
+    "title": "Radio on the Internet: 70,542 Stations",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture",
+      "Society"
+    ],
+    "text": "The 1980s are the decade radio stations name most often. 70,542 stations in 235 countries by genre, language and listens, on a map coloured by the music that leads in each place. The pages are the marks on the dial of an old table radio.",
+    "image": "images/powerbi_radio_stations.jpg",
+    "alt": "Radio on the Internet: 70,542 Stations Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZDkwOGQ1ZmYtYmQ4Yy00N2I2LTllNmYtOGY1NjQxMDc4NjQzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/RadioStations",
+    "keywords": "radio music stations genres languages streaming muzyka stacje radiowe gatunki lata 80",
+    "date": "2027-02-03"
+  },
+  {
+    "title": "A herbarium of Swiss pollen",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy",
+      "Health & food"
+    ],
+    "text": "Swiss beech trees flower all at once or hardly at all: their pollen fell from 3,904 grains in 2020 to 5 in 2021. Pages of an old herbarium show when seven plants fill the air, the record day of birch and the late summer of Davos.",
+    "image": "images/powerbi_pollen_switzerland.jpg",
+    "alt": "A herbarium of Swiss pollen Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzE4YzM4MWUtOTZlMi00N2ZhLWIxZGEtZDYyNDQ5ZjI4ZjQ5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/PollenSwitzerland",
+    "keywords": "pollen Switzerland allergy birch grass MeteoSwiss calendar pyłki Szwajcaria alergia brzoza zielnik",
+    "date": "2027-02-02"
+  },
+  {
+    "title": "1.2 Million Police Stops by the Colour of the Car",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Society"
+    ],
+    "text": "Of the stopped cars built in 1996 more than one in five is green, of those built in 2016 one in a hundred. Fifteen years of traffic stops in a county of Maryland show how colour went out of cars, with the makes, the reasons and the hours.",
+    "image": "images/powerbi_car_colours.jpg",
+    "alt": "1.2 Million Police Stops by the Colour of the Car Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjVhNTU1ZDAtNzQyNy00Mzc3LThkNDgtZTY5NDUzZWFjYmVjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/CarColours",
+    "keywords": "cars colour police traffic stops maryland auta kolory policja mandaty kontrola drogowa",
+    "date": "2027-02-01"
+  },
+  {
+    "title": "Dinosaurs: 21,285 Finds",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Dinosaurs have been found on every continent, but the province with the most finds is Alberta in Canada. 21,285 finds in 91 countries by age, group and name, with tracks and eggs, in layers of rock where a skeleton is dug out page by page.",
+    "image": "images/powerbi_dinosaurs.jpg",
+    "alt": "Dinosaurs: 21,285 Finds Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMWZmZWRiMDYtYTA2ZS00M2Y3LThhYTItYWU3OGUzNzE0NTEzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Dinosaurs",
+    "keywords": "dinosaurs fossils paleontology triceratops skeleton footprints dinozaury skamieliny paleontologia tyranozaur",
+    "date": "2027-01-31"
+  },
+  {
+    "title": "Six Million Chess Puzzles",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "The winning move lands on f7 more often than on any other square. 6.2 million Lichess puzzles by square, motif, mate and opening; the fork is the most common trick and castling the hardest one to see.",
+    "image": "images/powerbi_chess_puzzles.jpg",
+    "alt": "Six Million Chess Puzzles Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjI4YTMzYTgtMDE4Ni00NmU3LWE4MTYtZWIxMDBmMTJjYmU1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ChessPuzzles",
+    "keywords": "chess puzzles lichess tactics openings szachy zagadki taktyka debiuty mat",
+    "date": "2027-01-30"
+  },
+  {
+    "title": "The worst day of 624 river gauges",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "In May 1935 a small river in Nebraska carried 416 times the water of its usual yearly peak. The report compares 63,252 yearly peaks at 624 American gauges: March 1913 still holds the record at 28 of them.",
+    "image": "images/powerbi_river_floods.jpg",
+    "alt": "The worst day of 624 river gauges Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZTQxNmMzZTYtZjZhZi00MTM5LWJmYzktZThkOTVkMDVhYmVmIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/RiverFloodsUSA",
+    "keywords": "flood river water USGS dam Mississippi powódź rzeka woda tama rekord USA",
+    "date": "2027-01-29"
+  },
+  {
+    "title": "Names on Other Worlds",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "Small craters on Mars carry the names of towns, large ones those of scientists. All 9,054 official names on 50 planets, moons and asteroids: who and what they come from, when they were given and how big the places are.",
+    "image": "images/powerbi_planet_names.jpg",
+    "alt": "Names on Other Worlds Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYTUzZDQwNTUtMTA4OC00NzdjLWE0NDktMDBhNDM2MTdhOTc5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/PlanetNames",
+    "keywords": "planets moon mars venus craters names iau planety księżyc mars kratery nazwy kosmos",
+    "date": "2027-01-28"
+  },
+  {
+    "title": "The Squirrels of Central Park",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Nature & energy"
+    ],
+    "text": "The cinnamon squirrels come closer to people twice as often as the gray ones. 3,023 sightings from the squirrel census of 2018, with every squirrel a dot in the park, sewn in felt with a tail that curls round the chart.",
+    "image": "images/powerbi_park_squirrels.jpg",
+    "alt": "The Squirrels of Central Park Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMWI1MzIwNjgtMWQzMy00NjQ5LWFjNDAtOTI2ODZhN2ZkYjM3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ParkSquirrels",
+    "keywords": "squirrels central park new york animals census wiewiórki park nowy jork zwierzęta",
+    "date": "2027-01-27"
+  },
+  {
+    "title": "Dangerous Goods: US Product Recalls",
+    "tool": "Power BI",
+    "topics": [
+      "Economy",
+      "Health & food"
+    ],
+    "text": "2026 is the record year with 576 recalls. 10,144 recalls of toys, furniture, heaters and more since 1973: what was dangerous, where it was made and the biggest ones, led by 150 million pieces of toy jewelry.",
+    "image": "images/powerbi_product_recalls.jpg",
+    "alt": "Dangerous Goods: US Product Recalls Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZTkzZjAzYjUtZTFmZC00YzkwLTgzNTgtOWY3MGQyNWViNzhhIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ProductRecalls",
+    "keywords": "product recalls safety toys cpsc china wycofane produkty bezpieczeństwo zabawki",
+    "date": "2027-01-26"
+  },
+  {
+    "title": "New York sinks, Stockholm rises",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Since the early 1900s the sea at New York has come up by 36 cm, while at Stockholm it has gone down by 35 cm, because the land there rises. Of 412 tide gauges with long records, 338 show a rising sea and 74 a falling one.",
+    "image": "images/powerbi_sea_level.jpg",
+    "alt": "New York sinks, Stockholm rises Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZDA1NzNkZGQtMWFlOS00ZDIyLTg3MTEtN2RiYjYxZTkxNTYwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SeaLevel",
+    "keywords": "sea level tide gauge ocean climate coast satellite Stockholm poziom morza ocean światowy klimat wybrzeże mareograf",
+    "date": "2027-01-25"
+  },
+  {
+    "title": "New York by Ferry",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "A summer day has nearly three times the boardings of a winter day. 55.7 million boardings since 2017 on ten routes: one of them, the East River, carries 39%, and 22% of all boardings are at Wall Street.",
+    "image": "images/powerbi_ferries_nyc.jpg",
+    "alt": "New York by Ferry Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzJjMzUwMzYtZTFhMC00ZmQ3LTlhNTAtMGJiNTAyMDBlNmQ0IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/FerriesNYC",
+    "keywords": "new york ferry boats transport harbour nowy jork prom statki komunikacja",
+    "date": "2027-01-24"
+  },
+  {
+    "title": "Aurora Weather Since 1932",
+    "tool": "Power BI",
+    "topics": [
+      "Space",
+      "Nature & energy"
+    ],
+    "text": "Geomagnetic storms, which bring the northern lights, are nearly twice as frequent around the equinoxes as around the solstices. 34,690 days of measurements with the strongest storms, the quiet 2010s and the eleven-year beat of the Sun.",
+    "image": "images/powerbi_aurora.jpg",
+    "alt": "Aurora Weather Since 1932 Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiY2M4YWI2NTktMTg5YS00YjdkLWE1OWItZjMzNjYyMmRkYTMzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Aurora",
+    "keywords": "aurora northern lights geomagnetic storm sun kp zorza polarna burza magnetyczna słońce",
+    "date": "2027-01-23"
+  },
+  {
+    "title": "Film Sets of New York",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture",
+      "Cities & travel"
+    ],
+    "text": "In March 2023 the city gave 401 permits to shoot television, in September, during the strikes, 22. 20,665 permits by month, street and hour: almost two thirds of the shoots start between four and eight in the morning.",
+    "image": "images/powerbi_film_sets.jpg",
+    "alt": "Film Sets of New York Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZDMwYzdlZGYtMmQ2MS00M2NhLTkyMGItNjJmZjM0MjZlMWNlIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/FilmSetsNYC",
+    "keywords": "film television new york permits strike streets kino plany filmowe seriale nowy jork strajk",
+    "date": "2027-01-22"
+  },
+  {
+    "title": "Inside the hold: CO2 of Europe's ships",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy",
+      "Economy"
+    ],
+    "text": "In 2024 the CO2 of container ships on voyages of Europe jumped by 52% in a single year, while their number rose by 13%. The report shows 158 million tonnes of CO2 from 18,091 ships in 2025, by type, design and mile.",
+    "image": "images/powerbi_ships_co2.jpg",
+    "alt": "Inside the hold: CO2 of Europe's ships Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMThjNTEyYTQtODAyMy00MTllLThhOTAtMmYxODhjNzVmNjM3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ShipsCO2",
+    "keywords": "ships CO2 shipping container ship emissions Europe THETIS-MRV EMSA statki kontenerowiec emisje transport morski",
+    "date": "2027-01-21"
+  },
+  {
+    "title": "The New York Subway in Its Colours",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "108 million rides in one month, and the week of every station hour by hour. At stations of the L a weekend day has 93% of the rides of a weekday, at those of the 4, 5 and 6 only 46%. The pages are the tiled wall of an old station with mosaics.",
+    "image": "images/powerbi_subway_nyc.jpg",
+    "alt": "The New York Subway in Its Colours Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNzkxNTc1NDItOTIwMy00ZmRmLWJkYjEtNjU5MzlmNmM2ZDZhIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SubwayNYC",
+    "keywords": "new york subway metro mta transport stations nowy jork metro stacje komunikacja",
+    "date": "2027-01-20"
+  },
+  {
+    "title": "8,243 Languages of the World",
+    "tool": "Power BI",
+    "topics": [
+      "Society",
+      "Cities & travel"
+    ],
+    "text": "One language in five belongs to Papua New Guinea or Indonesia, and three in four lie between the tropics. The whole Glottolog catalogue on a map coloured by family, with the 183 languages that have no known relative.",
+    "image": "images/powerbi_languages.jpg",
+    "alt": "8,243 Languages of the World Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYjk0YTlkNWUtYzRjMC00MTFlLThhMGEtNGVlZTliYjk0OTkyIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WorldLanguages",
+    "keywords": "languages linguistics families map glottolog języki świata lingwistyka mapa",
+    "date": "2027-01-19"
+  },
+  {
+    "title": "The American solar farm boom",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "Texas has as much solar capacity in 187 large farms as California has in 893. The report follows all 6,611 farms in the database, the record year 2024 and the rows of panels that turn with the sun.",
+    "image": "images/powerbi_solar_farms_usa.jpg",
+    "alt": "The American solar farm boom Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiOGVlMGY1NzAtZTkyOS00ZDljLTk5MWYtMTgwN2I2ODgxYzNlIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SolarFarmsUSA",
+    "keywords": "solar solar farms photovoltaics USA Texas California energy farmy słoneczne fotowoltaika panele energia OZE",
+    "date": "2027-01-18"
+  },
+  {
+    "title": "Art in Colour",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "Orange is the most common strong colour in a great museum and purple the rarest: 20,878 works against 80. The key colours of 120,963 works of the Art Institute of Chicago on a real colour wheel, by period, kind, artist and country.",
+    "image": "images/powerbi_art_in_colour.jpg",
+    "alt": "Art in Colour Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNmU2N2UxMTMtMDk2MC00ZTA5LWIzOWQtNzllMTQ1Mjk0MjY4IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ArtInColour",
+    "keywords": "art museum colour chicago painting artists sztuka muzeum kolory malarstwo artyści",
+    "date": "2027-01-17"
+  },
+  {
+    "title": "Lighthouses of the World",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Nature & energy"
+    ],
+    "text": "More than one in four of the 9,616 lighthouses on this map is Swedish, and half of those with a known year were built by 1915. A night report where one beam sweeps over the coasts, the years, the range of the lamps and the tallest towers.",
+    "image": "images/powerbi_lighthouses.jpg",
+    "alt": "Lighthouses of the World Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjM1Y2IyYWMtZGZhZS00ZjM1LWI2ZTgtZTdlN2MwNmFiYzE1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Lighthouses",
+    "keywords": "lighthouse sea coast map wikidata Sweden latarnie morskie morze wybrzeże mapa",
+    "date": "2027-01-16"
+  },
+  {
+    "title": "Sweet Tooth: Sugar, Colours and Nutri-Score",
+    "tool": "Power BI",
+    "topics": [
+      "Health & food"
+    ],
+    "text": "A colour that needs a warning in the EU is in one of five American sweet products and in fewer than one of a hundred French ones. 323,237 products by sugar, additives and Nutri-Score; more than half of the rated ones get an E.",
+    "image": "images/powerbi_sweets.jpg",
+    "alt": "Sweet Tooth: Sugar, Colours and Nutri-Score Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYTNkZGY1YWItNjRjZC00OGUzLThlODAtYTcxZWQ0NmIyNmNjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SweetsNutriScore",
+    "keywords": "sweets candy sugar nutriscore additives chocolate słodycze cukier czekolada dodatki żelki",
+    "date": "2027-01-15"
+  },
+  {
+    "title": "4,466 Swiss cows are called Bella",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy",
+      "Society"
+    ],
+    "text": "In Switzerland 4,466 cows and heifers are called Bella, but farmers who speak French also like Tulipe, Vanille and Noisette. The report shows names, breeds, cantons and births, and how Holstein overtook the brown Braunvieh.",
+    "image": "images/powerbi_swiss_cows.jpg",
+    "alt": "4,466 Swiss cows are called Bella Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNjg4ZjEyNTQtN2Y5Zi00ZGM1LWI5ZDQtZTJhOWE5YWIxYzc1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SwissCows",
+    "keywords": "cows Switzerland cattle names breeds cantons paper cut krowy Szwajcaria imiona krów rasy bydła",
+    "date": "2027-01-14"
+  },
+  {
+    "title": "Whales and Dolphins",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "The humpback whale has 558,518 records, the vaquita 277. 2.4 million records of 94 species since 1584 on a map of the seas, with the species at risk, under a sunset with a pod passing by.",
+    "image": "images/powerbi_whales.jpg",
+    "alt": "Whales and Dolphins Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMTBmNTdhNmYtY2JjZS00ODcyLWIzODctNTY1NjYzOTkzMmQyIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WhalesAndDolphins",
+    "keywords": "whales dolphins ocean marine obis wieloryby delfiny ocean morze zwierzęta",
+    "date": "2027-01-13"
+  },
+  {
+    "title": "Paris on Film",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture",
+      "Cities & travel"
+    ],
+    "text": "Emily in Paris came to the Place de l'Estrapade 30 times. 15,852 outdoor shoots in ten years by street, production and season, with a map of the city drawn from its film sets, all on a wall of torn film posters.",
+    "image": "images/powerbi_paris_on_film.jpg",
+    "alt": "Paris on Film Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZTZiNTVhZTktYTY4Ny00MzM4LWE4Y2YtODZkMDVkZDc1ZTUxIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ParisOnFilm",
+    "keywords": "paris film tv series emily in paris lupin locations paryż filmy seriale plany filmowe",
+    "date": "2027-01-12"
+  },
+  {
+    "title": "Pulsars on an old oscilloscope",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "The fastest known pulsar turns 716 times a second, the slowest needs 76 seconds for one turn. The report shows 4,503 dead stars on laboratory screens from the sixties: how fast they spin, where they are and who found them.",
+    "image": "images/powerbi_pulsars.jpg",
+    "alt": "Pulsars on an old oscilloscope Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiOGYzYWY2MjQtYzhjZC00YjM2LTk0MDctNjhhMmU3NTJiODRkIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Pulsars",
+    "keywords": "pulsar neutron star ATNF CSIRO magnetar radio telescope FAST Milky Way pulsary gwiazda neutronowa kosmos astronomia",
+    "date": "2027-01-11"
+  },
+  {
+    "title": "Electric Cars of Washington State",
+    "tool": "Power BI",
+    "topics": [
+      "Economy",
+      "Nature & energy"
+    ],
+    "text": "Four in ten of the 304,884 electric cars on the register are Teslas. Makes, models, counties and the range, which grew from 76 miles for the cars of 2011 to 277 for those of 2020. The pages are batteries at the charger.",
+    "image": "images/powerbi_electric_cars.jpg",
+    "alt": "Electric Cars of Washington State Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiY2VkYzFjOTYtZjQ0ZC00NGQ3LThiODAtMTFiMjkyMWZiMmI1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ElectricCars",
+    "keywords": "electric cars ev tesla washington range auta elektryczne samochody zasięg motoryzacja",
+    "date": "2027-01-10"
+  },
+  {
+    "title": "Lottery Balls: No Lucky Number",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "Powerball's white 21 came up 128 times and 13 only 80, and a test shows that this is just what luck does. 4,609 draws of Powerball and Mega Millions with every ball, pair and sum. No tips, only chance.",
+    "image": "images/powerbi_lottery_balls.jpg",
+    "alt": "Lottery Balls: No Lucky Number Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiY2I0NjhlZDItNGRlMS00MjliLTg0OTAtYzgxMjNkY2Q4N2I2IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/LotteryBalls",
+    "keywords": "lottery powerball mega millions probability chance lotto losowanie prawdopodobieństwo kule",
+    "date": "2027-01-09"
+  },
+  {
+    "title": "How far is the next toilet in Australia?",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Society"
+    ],
+    "text": "In the desert of Western Australia the nearest toilet on the map is 455 km away. The report shows 20,646 toilets from OpenStreetMap: where they are, how many a wheelchair can enter, what they cost and which are pit toilets.",
+    "image": "images/powerbi_toilets_australia_map.jpg",
+    "alt": "How far is the next toilet in Australia? Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNWRiMGU1MGEtOWIxNy00YzNlLWI3ZmItMjQzZDU0M2E4OWE1IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ToiletsAustralia",
+    "keywords": "toilets Australia OpenStreetMap accessibility wheelchair map toalety Australia mapa dostępność podróże",
+    "date": "2027-01-08"
+  },
+  {
+    "title": "Tsunamis and Volcanic Eruptions",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "The tsunami of 2004 killed 227,899 people, more than a third of all known tsunami deaths in the records. 2,895 tsunamis and 903 significant eruptions over six thousand years, with the highest waves, the deadliest volcanoes and the ring of fire.",
+    "image": "images/powerbi_waves_volcanoes.jpg",
+    "alt": "Tsunamis and Volcanic Eruptions Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjQzNDQ1NmItZjNmOC00NThjLWI5MDktNDhjMTRiYjY1NDc5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/WavesAndVolcanoes",
+    "keywords": "tsunami volcano eruption earthquake noaa disasters tsunami wulkany erupcje trzęsienia ziemi katastrofy",
+    "date": "2027-01-07"
+  },
+  {
+    "title": "What Seattle Borrows",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture",
+      "Society"
+    ],
+    "text": "In 2010 the library lent 2% of its loans online, in 2025 it was 64%, and audiobooks have nearly caught up with e-books. 180 million loans since 2005 with the favourite titles, authors and formats, on a shelf where the pages are books.",
+    "image": "images/powerbi_seattle_library.jpg",
+    "alt": "What Seattle Borrows Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNDI5ZTFkYTYtNmMzMC00ZWNlLTkwOTEtNGY3ZTNmYWE1MmIyIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SeattleLibrary",
+    "keywords": "library books ebooks audiobooks reading seattle biblioteka książki ebooki audiobooki czytanie",
+    "date": "2027-01-06"
+  },
+  {
+    "title": "Fireballs over the Earth",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "One fireball, Chelyabinsk in 2013, released 37% of all the energy of the 1,074 recorded since 1988. Where they burst, how fast they fly and how deep they get, from sensors of the US government published by NASA. The charts lie in holes burnt into black paper.",
+    "image": "images/powerbi_fireballs.jpg",
+    "alt": "Fireballs over the Earth Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZTE0NjQwNDgtNDdkNy00N2UwLTg1NjYtMjBjYjA2YTAzN2Y3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Fireballs",
+    "keywords": "meteors fireballs bolides nasa asteroids chelyabinsk meteory bolidy asteroidy kosmos czelabińsk",
+    "date": "2027-01-05"
+  },
+  {
+    "title": "Every ski run on the open map",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture",
+      "Cities & travel"
+    ],
+    "text": "The downhill pistes on the open map would go once around the Earth and a third more: 54,375 km. Yet the middle ski area has only 2.8 km of runs and three lifts, while Dolomiti Superski in Italy has over 1,000 km.",
+    "image": "images/powerbi_ski_pistes_world.jpg",
+    "alt": "Every ski run on the open map Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMGM3NTBjNDctZjBhZi00MGNjLWIwMzktZTQ1MDZlNzMyNGQ5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SkiPistes",
+    "keywords": "ski pistes ski lifts mountains Alps OpenStreetMap winter narty trasy narciarskie wyciągi góry zima",
+    "date": "2027-01-04"
+  },
+  {
+    "title": "Austin's Animal Shelter",
+    "tool": "Power BI",
+    "topics": [
+      "Society",
+      "Nature & energy"
+    ],
+    "text": "The share of animals that were adopted rose from 38% in 2014 to 62% in 2024. 173,770 arrivals at a shelter in Texas: who finds a home, who waits the longest and what they are called. Max leads among dogs, Luna among cats.",
+    "image": "images/powerbi_austin_shelter.jpg",
+    "alt": "Austin's Animal Shelter Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMjllZWJmN2ItZGM1ZS00MzEzLWIzNmItMTUwMGYwM2JkOWEzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/AustinShelter",
+    "keywords": "animals dogs cats shelter adoption austin texas schronisko psy koty adopcja zwierzęta",
+    "date": "2027-01-03"
+  },
+  {
+    "title": "Would You Eat Here? Food Hygiene in the UK",
+    "tool": "Power BI",
+    "topics": [
+      "Health & food"
+    ],
+    "text": "Takeaways are rated 0, 1 or 2 fourteen times as often as schools: 5.7% against 0.4%. 616,882 places by kind, council and chain, and what they lose points for, on the tiled wall of a chip shop where the pages are order tickets.",
+    "image": "images/powerbi_food_hygiene.jpg",
+    "alt": "Would You Eat Here? Food Hygiene in the UK Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNjJlZmQyZDktZGU3OS00ZmVjLThiZTktY2U3YjAwMjkzMjk5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/FoodHygiene",
+    "keywords": "food hygiene restaurants takeaway ratings uk fsa higiena żywność restauracje jedzenie wielka brytania",
+    "date": "2027-01-02"
+  },
+  {
+    "title": "Polish Surnames",
+    "tool": "Power BI",
+    "topics": [
+      "Society"
+    ],
+    "text": "Nowak leads with 198,125 people, ahead of Kowalski with 134,435. The surnames of all 42.8 million people in the PESEL register by region, ending and meaning, and the names that stayed at home in one region.",
+    "image": "images/powerbi_polish_surnames.jpg",
+    "alt": "Polish Surnames Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiYzE1NzVkZDUtYTQ3OC00NmE0LWFkZmUtOGIwODExZGQ5NjA5IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/PolishSurnames",
+    "keywords": "poland surnames names pesel genealogy polska nazwiska pesel regiony województwa genealogia",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "The Tube: who rides, when and where",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel"
+    ],
+    "text": "Waterloo moves as many people on an average day as Roding Valley station does in a whole year: about 204,000. The report follows 1.59 billion rides by line, station and hour, up to trains with 635 people on board.",
+    "image": "images/powerbi_london_underground.jpg",
+    "alt": "The Tube: who rides, when and where Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNjdmODg0ZGEtYzNlZS00ZjgxLTlkZDEtYjNmNzg4ZThjNmFiIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/TubeLondon",
+    "keywords": "London Underground Tube metro TfL passengers stations Londyn metro w Londynie pasażerowie stacje",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Vanishing Cars",
+    "tool": "Power BI",
+    "topics": [
+      "Economy",
+      "Society"
+    ],
+    "text": "Of 1.2 million Vauxhall Cavaliers on British roads in 1994, 987 are left. What happened to every model since then: the ones that vanished, the ones that last and the ones that wait in garages.",
+    "image": "images/powerbi_vanishing_cars.jpg",
+    "alt": "Vanishing Cars Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMmUzNTYzOTktNWE4ZC00MTM4LTlmNmItNjQ1ZWYxOWM4ZTk3IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/VanishingCars",
+    "keywords": "cars uk ford vauxhall dvla classic samochody auta wielka brytania klasyki motoryzacja",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "Powerlifting: Four Million Starts",
+    "tool": "Power BI",
+    "topics": [
+      "Sport & culture"
+    ],
+    "text": "Women were 12% of the starts in 1990 and 36% in 2025. Four million starts in the squat, bench press and deadlift by body weight and equipment, with the strongest lifters of all time. A barbell crosses the pages and bends more on each.",
+    "image": "images/powerbi_powerlifting.jpg",
+    "alt": "Powerlifting: Four Million Starts Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMjgwYWRmMDQtNzE0Ni00YmY4LWIyOWYtZmJmZDE3ZjAwZmM0IiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/Powerlifting",
+    "keywords": "powerlifting strength squat bench deadlift gym trójbój siłowy przysiad wyciskanie martwy ciąg siłownia",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "The Trees of Paris",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Nature & energy"
+    ],
+    "text": "One tree in five is a plane, and in the 7th district it is almost one in two. All 220,281 trees looked after by the city, with a map of Paris drawn from nothing but its trees. The pages are cut-paper leaves on a twig.",
+    "image": "images/powerbi_paris_trees.jpg",
+    "alt": "The Trees of Paris Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiMWZkYzEzOWEtN2I4Yi00N2MzLWFlNmYtYmRjNGM4YjJmZjRjIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ParisTrees_December2026",
+    "keywords": "paris france trees nature city map drzewa paryż przyroda miasto mapa",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "The biggest explosions on the Sun",
+    "tool": "Power BI",
+    "topics": [
+      "Space"
+    ],
+    "text": "Only 0.4% of all solar flares are of the strongest class X, but they carry 31% of the X-ray energy. The report follows 82,345 flares from 1995 to 2026 by class, solar cycle and place on the Sun.",
+    "image": "images/powerbi_solar_flares.jpg",
+    "alt": "The biggest explosions on the Sun Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZjllNTA2YmItOGJmMi00ZTc1LWIwYWUtZDk3YTJhMzNlMTAxIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/SolarFlares",
+    "keywords": "Sun solar flares GOES NOAA X-ray solar cycle sunspots Słońce rozbłyski kosmos cykl słoneczny aktywność",
+    "date": "2026-12-27"
+  },
+  {
     "title": "26 Million Parking Tickets",
     "tool": "Power BI",
     "topics": [
