@@ -1,5 +1,20 @@
 [
   {
+    "title": "26 Million Parking Tickets",
+    "tool": "Power BI",
+    "topics": [
+      "Cities & travel",
+      "Economy"
+    ],
+    "text": "The street sweeper is behind one ticket in four. Los Angeles since 2014 on a map, by ten minutes, reason, make and colour of car; bus lane tickets went from 2,618 in 2024 to 110,398 in 2025. The pages look like airbrush art of the 1980s.",
+    "image": "images/powerbi_parking_la.jpg",
+    "alt": "26 Million Parking Tickets Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiNGJkOTgwMjMtZjhiNi00YjAyLTkzNTktZjdkYjM1ZGUzMTAwIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ParkingTicketsLA",
+    "keywords": "parking tickets los angeles cars fines mandaty parkowanie los angeles auta kary",
+    "date": "2026-12-26"
+  },
+  {
     "title": "Butterflies of Europe",
     "tool": "Power BI",
     "topics": [
