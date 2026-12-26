@@ -1,5 +1,19 @@
 [
   {
+    "title": "Butterflies of Europe",
+    "tool": "Power BI",
+    "topics": [
+      "Nature & energy"
+    ],
+    "text": "The Painted Lady comes from Africa in waves: 8% of all records in 2009 and under 1% a year later. 30.5 million records of 403 species by month, country and family, pinned in a museum drawer whose wings carry the charts.",
+    "image": "images/powerbi_butterflies.jpg",
+    "alt": "Butterflies of Europe Power BI dashboard preview",
+    "url": "https://app.powerbi.com/view?r=eyJrIjoiZTVkMDEyOWItZDQxYi00Yjk5LWE3ZmQtNTllNmQxMjE2Y2UzIiwidCI6Ijc1ZjM5YjcwLTgxMTAtNDM0Yi1iYTU3LWFlOGY1Mzc5MjE1MCJ9",
+    "source": "https://github.com/kagap/powerbi/tree/main/ButterfliesEurope",
+    "keywords": "butterflies insects nature gbif europe motyle owady przyroda europa",
+    "date": "2026-12-26"
+  },
+  {
     "title": "From Natalia to Nikodem: Names in Poland",
     "tool": "Power BI",
     "topics": [
